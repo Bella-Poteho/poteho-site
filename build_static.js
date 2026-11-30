@@ -362,14 +362,18 @@ function renderProduct(p, lang) {
       </div>
     </div>`;
 
+  /* These are request-a-quote catalogue pages: no public price, no reviews.
+     Google requires a valid Offer (with price + priceCurrency), a Review, or
+     an AggregateRating on Product markup. We deliberately do not invent one,
+     so use valid Organization markup instead of incomplete Product markup. */
   const productJSONLD = {
     "@context": "https://schema.org",
-    "@type": "Product",
-    name: name,
-    image: imgAbs,
-    description: tf(p["description_" + lang] || p.description_en, lang),
-    brand: { "@type": "Brand", name: site.company || BRAND },
-    offers: { "@type": "Offer", availability: "https://schema.org/InStock" }
+    "@type": "Organization",
+    name: site.company || BRAND,
+    url: SITE,
+    logo: SITE + "/assets/poteho-logo.png",
+    email: site.email,
+    telephone: site.phone
   };
   const breadcrumbJSONLD = {
     "@context": "https://schema.org",
