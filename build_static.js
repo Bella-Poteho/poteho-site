@@ -153,6 +153,44 @@ function injectStaticBlogCards() {
   );
 }
 
+/* ---------- extensionless legacy product redirects ----------
+   Google sometimes indexes /products/<slug>.ru without the .html suffix.
+   Netlify splats cannot be followed by a literal suffix, so generate the
+   explicit 301 rules from the manually maintained .html rules at build time. */
+function syncLegacyRedirects() {
+  const file = path.join(ROOT, "_redirects");
+  const src = fs.readFileSync(file, "utf8");
+  const manual = src.split("# GENERATED_LEGACY_EXTENSIONLESS:START")[0];
+  const existing = new Set();
+  const generated = new Set();
+
+  manual.split(/\r?\n/).forEach((line) => {
+    const any = line.match(/^(\/[^\s]+)\s+\S+\s+\d+\s*$/);
+    if (any) existing.add(any[1]);
+    const old = line.match(/^(\/[^\s]+\.html)\s+\/products\.html\s+301\s*$/);
+    if (!old) return;
+    const bare = old[1].replace(/\.html$/, "");
+    if (!existing.has(bare)) generated.add(bare);
+  });
+
+  const block = Array.from(generated)
+    .sort()
+    .map((p) => `${p}  /products.html  301`)
+    .join("\n");
+  const re =
+    /([#] GENERATED_LEGACY_EXTENSIONLESS:START)[\s\S]*?([#] GENERATED_LEGACY_EXTENSIONLESS:END)/;
+  if (!re.test(src)) {
+    console.warn("Warning: generated redirect markers not found in _redirects");
+    return;
+  }
+  fs.writeFileSync(
+    file,
+    src.replace(re, (_m, start, end) => `${start}\n${block}\n${end}`),
+    "utf8"
+  );
+  console.log("Generated extensionless redirects:", generated.size);
+}
+
 /* ---------- shared header / footer ---------- */
 function header(lang, active, langSwitchHtml) {
   const nav = [
@@ -559,8 +597,9 @@ const blogDir = path.join(ROOT, "blog");
 fs.mkdirSync(prodDir, { recursive: true });
 fs.mkdirSync(blogDir, { recursive: true });
 
-/* Pre-render article links into the static home/blog pages first. */
+/* Pre-render article links and keep legacy redirects complete. */
 injectStaticBlogCards();
+syncLegacyRedirects();
 
 let count = 0;
 products.forEach((p) => {
