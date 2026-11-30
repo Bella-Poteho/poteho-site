@@ -1,4 +1,4 @@
-/* Poteho live chat — Tawk.to widget (added 2026-11-30)
+/* Poteho live chat — Tawk.to widget (added 2026-11-30; rebuild trigger)
  * Kept as a standalone file so all pages share one snippet.
  * To change the widget/property, only edit s1.src below. */
 (function () {
