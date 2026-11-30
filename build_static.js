@@ -97,6 +97,62 @@ function trunc(s, n) {
   return s.length > n ? s.slice(0, n - 1).trim() + "…" : s;
 }
 
+/* ---------- crawlable blog cards for index.html / blog.html ----------
+   The SPA also renders these cards from data/posts.json. We pre-render the
+   same links into the HTML at build time so Google can discover every
+   article without executing JavaScript. */
+const MONTHS = ["January", "February", "March", "April", "May", "June",
+  "July", "August", "September", "October", "November", "December"];
+function postDateStr(iso) {
+  const m = String(iso || "").match(/^(\d{4})-(\d{2})-(\d{2})/);
+  if (!m) return "";
+  return `${MONTHS[Number(m[2]) - 1] || ""} ${Number(m[3])}, ${m[1]}`.trim();
+}
+function postCardHTML(post) {
+  const img = post.image || postsData.thumb || "/assets/blog-thumb.svg";
+  return `
+    <a href="/blog/${encodeURIComponent(post.slug)}.html" class="blog-card">
+      <div class="thumb"><img src="${esc(img)}" alt="${esc(post.title)}" loading="lazy" /></div>
+      <div class="body">
+        <div class="meta">${esc(post.category)} · ${esc(post.minutes)} min · ${esc(postDateStr(post.date))}</div>
+        <h3>${esc(post.title)}</h3>
+        <p>${esc(post.excerpt)}</p>
+        <span class="read-more" data-i18n="bl.readmore">Read article →</span>
+      </div>
+    </a>`;
+}
+function replaceMarkedSection(file, marker, html) {
+  const full = path.join(ROOT, file);
+  let src = fs.readFileSync(full, "utf8");
+  const re = new RegExp(`<!-- ${marker}:START -->[\\s\\S]*?<!-- ${marker}:END -->`);
+  if (!re.test(src)) {
+    console.warn(`Warning: ${marker} markers not found in ${file}`);
+    return;
+  }
+  src = src.replace(
+    re,
+    `<!-- ${marker}:START -->\n${html}\n<!-- ${marker}:END -->`
+  );
+  fs.writeFileSync(full, src, "utf8");
+}
+function injectStaticBlogCards() {
+  replaceMarkedSection(
+    "index.html",
+    "STATIC_HOME_BLOG",
+    posts.slice(0, 3).map(postCardHTML).join("")
+  );
+  replaceMarkedSection(
+    "blog.html",
+    "STATIC_BLOG_GRID",
+    posts.map(postCardHTML).join("")
+  );
+  console.log(
+    "Static blog cards injected:",
+    posts.length,
+    "on blog.html, 3 on index.html"
+  );
+}
+
 /* ---------- shared header / footer ---------- */
 function header(lang, active, langSwitchHtml) {
   const nav = [
@@ -502,6 +558,9 @@ const prodDir = path.join(ROOT, "products");
 const blogDir = path.join(ROOT, "blog");
 fs.mkdirSync(prodDir, { recursive: true });
 fs.mkdirSync(blogDir, { recursive: true });
+
+/* Pre-render article links into the static home/blog pages first. */
+injectStaticBlogCards();
 
 let count = 0;
 products.forEach((p) => {
