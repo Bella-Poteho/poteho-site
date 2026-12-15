@@ -21,6 +21,13 @@ const ROOT = __dirname;
 const SITE = "https://poteho.com";
 const BRAND = "Poteho";
 
+/* Normalize a site-relative asset path to exactly one leading slash.
+   Data sources mix "assets/x.jpg" and "/assets/x.jpg"; without this,
+   prefixing "/" produces "//assets" and yields https://poteho.com//assets. */
+function assetPath(p) {
+  return "/" + String(p || "assets/placeholder.svg").replace(/^\/+/, "");
+}
+
 /* Build date — embedded as <meta name="poteho-build"> so a redeploy is
    easy to confirm live (and it forces Netlify to refresh every page). */
 const BUILD_DATE = new Date().toISOString().slice(0, 10);
@@ -286,7 +293,7 @@ function renderProduct(p, lang) {
   const short = tf(p["short_" + lang] || p.short_en, lang);
   const cat = p.cat;
   const catName = t(lang, "cat." + cat);
-  const img = "/" + (p.img || p.images?.[0] || "assets/placeholder.svg");
+  const img = assetPath(p.img || p.images?.[0] || "assets/placeholder.svg");
   const imgAbs = SITE + img;
   const metaDesc = trunc(short || desc, 160);
 
@@ -447,7 +454,7 @@ function blogLangSwitch(slug) {
 function renderBlog(post) {
   const title = post.title;
   const metaDesc = trunc(post.excerpt, 160);
-  const img = "/" + (post.image || postsData.thumb || "assets/blog-thumb.svg");
+  const img = assetPath(post.image || postsData.thumb || "assets/blog-thumb.svg");
   const imgAbs = SITE + img;
   const dateStr = new Date(post.date + "T00:00:00").toLocaleDateString("en-US", {
     year: "numeric",
