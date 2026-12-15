@@ -223,7 +223,7 @@ function header(lang, active, langSwitchHtml) {
 }
 
 function footer(lang) {
-  const cats = ["carriers", "beds", "fences", "apparel", "rehab"];
+  const cats = ["rehab", "carriers", "beds", "fences", "apparel"];
   const catLinks = cats
     .map(
       (c) =>

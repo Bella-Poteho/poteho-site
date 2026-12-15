@@ -16,7 +16,7 @@ const I18N = {
     "nav.home": "Home", "nav.products": "Products", "nav.blog": "Blog",
     "nav.about": "About", "nav.contact": "Contact", "nav.quote": "Get a Quote",
 
-    "footer.desc": "Poteho supplies pet carriers, beds & mats, fences & leashes, apparel and rehabilitation products. Wholesale worldwide with low MOQ, custom branding and reliable shipping.",
+    "footer.desc": "Poteho specialises in pet rehabilitation gear — blind-dog halos, drop-foot braces, lift harnesses and recovery wear — alongside carriers, beds & mats, fences & leashes and apparel. Wholesale worldwide with low MOQ, custom branding and reliable shipping.",
     "footer.products": "Products", "footer.company": "Company", "footer.connect": "Contact",
     "footer.aboutus": "About us", "footer.blog": "Blog", "footer.contact": "Contact",
     "footer.getquote": "Get a quote", "footer.cookie": "Cookie Policy",
@@ -48,7 +48,7 @@ const I18N = {
     "lead.privacy": "We never share your information.",
 
     "prod.eyebrow": "Catalog", "prod.h2": "Pet supplies catalog",
-    "prod.p": "37 products in five categories from the Poteho catalogue: carriers, beds and mats, fences and leashes, apparel and rehabilitation.",
+    "prod.p": "37 products in five categories from the Poteho catalogue — rehabilitation gear (blind-dog halos, drop-foot braces, lift harnesses, recovery wear), carriers, beds and mats, fences and leashes, and apparel.",
     "prod.ctaH2": "Can't find what you need?",
     "prod.ctaP": "Send us your spec or idea — we develop custom pet products every week.",
     "prod.ctaBtn": "Start a Custom Project",
@@ -67,9 +67,9 @@ const I18N = {
     "spec.Wheels": "Wheels", "spec.Load": "Load capacity", "spec.Fabric": "Fabric",
     "spec.Feature": "Feature",
 
-    "hero.eyebrow": "Pet Supplies · Wholesale Supplier",
-    "hero.h1": "Premium pet products, built for happy homes",
-    "hero.p": "From travel carriers and beds to apparel, leashes and rehabilitation aids, Poteho helps retailers and brands source the full catalogue with low MOQs, custom branding and worldwide shipping.",
+    "hero.eyebrow": "Pet Rehabilitation & Supplies · Wholesale Supplier",
+    "hero.h1": "Pet rehab gear and everyday essentials, made with care",
+    "hero.p": "From rehabilitation aids — blind-dog halos, drop-foot braces, lift harnesses and recovery wear — to carriers, beds, leashes and apparel, Poteho helps retailers and brands source the full catalogue with low MOQs, custom branding and worldwide shipping.",
     "hero.browse": "Browse Products", "hero.quote": "Request Wholesale Price",
     "hero.stat1": "Founded", "hero.stat2": "Years export experience", "hero.stat3": "Export countries",
 
@@ -95,7 +95,7 @@ const I18N = {
     "cookie.accept": "Accept", "cookie.decline": "Decline",
 
     "ab.eyebrow": "Our story", "ab.h1": "Built by people who actually love pets",
-    "ab.p1": "Poteho was founded in 2020 with one simple idea: pet products should be safe, durable and nice to look at. In just a few years we've grown into a trusted partner for brands and retailers across the world.",
+    "ab.p1": "Poteho was founded in 2020 with one simple idea: pet products should be safe, durable and nice to look at. In just a few years we've grown into a trusted partner for brands and retailers across the world. Today, pet rehabilitation is at the heart of what we do — blind-dog halos, drop-foot braces, lift harnesses and recovery wear designed to give dogs comfort, mobility and dignity — alongside our carriers, beds, leashes and apparel.",
     "ab.p2": "We're still picky about materials, and we still treat every order — whether it's 100 units or 100,000 — like it matters. Because it does.",
     "ab.work": "Work with us",
     "abw.eyebrow": "What we do", "abw.h2": "From concept to container",
@@ -236,7 +236,7 @@ const I18N = {
     "nav.home": "首页", "nav.products": "产品中心", "nav.blog": "博客",
     "nav.about": "关于我们", "nav.contact": "联系我们", "nav.quote": "获取报价",
 
-    "footer.desc": "优质宠物外出包与宠物用品，面向全球零售商和品牌批发。低起订量、支持定制品牌、发货可靠。",
+    "footer.desc": "Poteho 专注宠物康复用品 — 导盲犬光环项圈、垂足护具、助行背带、术后康复服，同时提供外出包、窝垫、围栏牵引与宠物服饰。面向全球零售商和品牌批发，低起订量、支持定制品牌、发货可靠。",
     "footer.products": "产品分类", "footer.company": "公司", "footer.connect": "联系方式",
     "footer.aboutus": "关于我们", "footer.blog": "博客", "footer.contact": "联系我们",
     "footer.getquote": "获取报价", "footer.cookie": "Cookie 政策",
@@ -268,7 +268,7 @@ const I18N = {
     "lead.privacy": "我们绝不泄露您的信息。",
 
     "prod.eyebrow": "产品目录", "prod.h2": "宠物用品产品目录",
-    "prod.p": "Poteho 画册共 37 款产品，分五大类：宠物外出包、窝垫、围栏与牵引、宠物服饰、宠物康复。",
+    "prod.p": "Poteho 画册共 37 款产品，分五大类：宠物康复（导盲光环项圈、垂足护具、助行背带、康复服）、宠物外出包、窝垫、围栏与牵引、宠物服饰。",
     "prod.ctaH2": "没有找到想要的产品？",
     "prod.ctaP": "把您的规格或想法发给我们 — 我们每周都在开发新的宠物产品。",
     "prod.ctaBtn": "启动定制项目",
@@ -287,9 +287,9 @@ const I18N = {
     "spec.Wheels": "轮子", "spec.Load": "承重", "spec.Fabric": "面料",
     "spec.Feature": "特点",
 
-    "hero.eyebrow": "宠物用品 · 批发供应商",
-    "hero.h1": "优质宠物用品，为快乐的家庭而生",
-    "hero.p": "从外出包到日常必需品，Poteho 帮助零售商和品牌以低起订量、定制品牌服务与全球配送，采购可靠的宠物用品。",
+    "hero.eyebrow": "宠物康复与用品 · 批发供应商",
+    "hero.h1": "宠物康复用品与日常必需品，用心打造",
+    "hero.p": "从康复用品 — 导盲犬光环项圈、垂足护具、助行背带、术后康复服 — 到外出包、窝垫、牵引绳与宠物服饰，Poteho 帮助零售商和品牌以低起订量、定制品牌服务与全球配送，采购全品类宠物用品。",
     "hero.browse": "浏览产品", "hero.quote": "获取批发价",
     "hero.stat1": "成立年份", "hero.stat2": "年出口经验", "hero.stat3": "出口国家",
 
@@ -315,7 +315,7 @@ const I18N = {
     "cookie.accept": "接受", "cookie.decline": "拒绝",
 
     "ab.eyebrow": "我们的故事", "ab.h1": "由真正爱宠物的人创立",
-    "ab.p1": "Poteho 创立于 2020 年，初心很简单：宠物产品应当安全、耐用又好看。短短几年，我们已成长为全球品牌与零售商信赖的合作伙伴。",
+    "ab.p1": "Poteho 创立于 2020 年，初心很简单：宠物产品应当安全、耐用又好看。短短几年，我们已成长为全球品牌与零售商信赖的合作伙伴。如今，宠物康复是我们业务的核心 — 导盲犬光环项圈、垂足护具、助行背带与术后康复服，帮助犬只重获舒适、行动能力与尊严 — 同时涵盖外出包、窝垫、牵引绳与宠物服饰。",
     "ab.p2": "我们依然对材料很挑剔，依然把每一个订单 — 无论是 100 个还是 10 万个 — 都当作大事来办。因为它确实重要。",
     "ab.work": "与我们合作",
     "abw.eyebrow": "我们做什么", "abw.h2": "从创意到集装箱",

@@ -21,7 +21,7 @@ const POSTS_URL = "data/posts.json";
 const PLACEHOLDER_IMG = "assets/placeholder.svg";
 
 /* Categories (ids match products.json "cat" values) */
-const CATS = ["carriers", "beds", "fences", "apparel", "rehab"];
+const CATS = ["rehab", "carriers", "beds", "fences", "apparel"];
 
 let PRODUCTS = [];
 let SITE = {};
@@ -178,7 +178,12 @@ function renderCats() {
 function renderGrid() {
   const gridEl = document.getElementById("productGrid");
   if (!gridEl) return;
-  gridEl.innerHTML = PRODUCTS.map(cardHTML).join("");
+  // Sort by category priority (rehab first), preserving within-category order.
+  const sorted = PRODUCTS.slice().sort((a, b) => {
+    const ia = CATS.indexOf(a.cat), ib = CATS.indexOf(b.cat);
+    return (ia < 0 ? 999 : ia) - (ib < 0 ? 999 : ib);
+  });
+  gridEl.innerHTML = sorted.map(cardHTML).join("");
 }
 
 /* ---------- Category page (?cat=) ---------- */
