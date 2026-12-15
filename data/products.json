@@ -1157,6 +1157,594 @@
         "assets/products/pth-1604.jpg"
       ],
       "featured": false
+    },
+    {
+      "id": "pth-1302",
+      "sku": "PTH-1302",
+      "cat": "beds",
+      "name_en": "PVC Waterproof Anti-slip Mat",
+      "name_zh": "PVC防水防滑垫",
+      "short_en": "Waterproof PVC floor mat in two large sizes, 4 mm thick.",
+      "short_zh": "PVC防水地垫，两种大尺寸可选，厚4mm。",
+      "description_en": "A waterproof PVC anti-slip mat for floors and entryways. Supplied in 100×120 cm and 180×240 cm, both 4 mm thick, to protect flooring and give pets secure footing.",
+      "description_zh": "PVC防水防滑地垫，适合门口及室内地面。提供100×120cm与180×240cm两种尺寸，厚度均为4mm，保护地板并为宠物提供稳固抓地力。",
+      "specs": [
+        {
+          "k": "Model",
+          "v": "PTH-1302"
+        },
+        {
+          "k": "Material",
+          "v": "PVC"
+        },
+        {
+          "k": "Size",
+          "v": "100×120 cm / 180×240 cm"
+        },
+        {
+          "k": "Thickness",
+          "v": "4 mm"
+        },
+        {
+          "k": "Feature",
+          "v": "Waterproof, anti-slip"
+        }
+      ],
+      "moq": "",
+      "img": "assets/products/pth-1302.jpg",
+      "images": [
+        "assets/products/pth-1302.jpg"
+      ],
+      "featured": false
+    },
+    {
+      "id": "pth-1303",
+      "sku": "PTH-1303",
+      "cat": "beds",
+      "name_en": "Anti-slip Mat",
+      "name_zh": "宠物防滑垫",
+      "short_en": "Polyester + TPE anti-slip mat, 6 mm thick, custom sizes.",
+      "short_zh": "涤纶+TPE防滑垫，厚6mm，尺寸可定制。",
+      "description_en": "A soft anti-slip mat made from polyester and TPE, 6 mm thick. Available in grey/dark grey and beige brown/blue, in 100×100 cm and 60×100 cm. Sizes can be customized, including rolls.",
+      "description_zh": "涤纶+TPE材质防滑垫，厚6mm。灰/深灰、米棕/蓝配色，规格100×100cm与60×100cm；尺寸可定制，也可按卷供货。",
+      "specs": [
+        {
+          "k": "Model",
+          "v": "PTH-1303"
+        },
+        {
+          "k": "Material",
+          "v": "Polyester + TPE"
+        },
+        {
+          "k": "Color",
+          "v": "Gray/Dark Gray; Beige brown/Blue"
+        },
+        {
+          "k": "Size",
+          "v": "100×100 cm / 60×100 cm"
+        },
+        {
+          "k": "Thickness",
+          "v": "6 mm"
+        },
+        {
+          "k": "Note",
+          "v": "Size can be customized; rolls available"
+        }
+      ],
+      "moq": "",
+      "img": "assets/products/pth-1303.jpg",
+      "images": [
+        "assets/products/pth-1303.jpg"
+      ],
+      "featured": false
+    },
+    {
+      "id": "pth-1304",
+      "sku": "PTH-1304",
+      "cat": "beds",
+      "name_en": "Anti-slip Mat",
+      "name_zh": "宠物防滑垫",
+      "short_en": "Slimmer 4.5 mm polyester + TPE mat in two sizes and colours.",
+      "short_zh": "涤纶+TPE薄款防滑垫，厚4.5mm，两色两尺寸。",
+      "description_en": "A 4.5 mm anti-slip mat in polyester and TPE, offered in grey and light brown with 80×120 cm and 60×100 cm sizes. Custom sizes and roll formats are available on request.",
+      "description_zh": "涤纶+TPE防滑垫，厚4.5mm。灰色与浅棕色，规格80×120cm与60×100cm；支持尺寸定制及按卷供货。",
+      "specs": [
+        {
+          "k": "Model",
+          "v": "PTH-1304"
+        },
+        {
+          "k": "Material",
+          "v": "Polyester + TPE"
+        },
+        {
+          "k": "Color",
+          "v": "Gray / Light Brown"
+        },
+        {
+          "k": "Size",
+          "v": "80×120 cm / 60×100 cm"
+        },
+        {
+          "k": "Thickness",
+          "v": "4.5 mm"
+        },
+        {
+          "k": "Note",
+          "v": "Size can be customized; rolls available"
+        }
+      ],
+      "moq": "",
+      "img": "assets/products/pth-1304.jpg",
+      "images": [
+        "assets/products/pth-1304.jpg"
+      ],
+      "featured": false
+    },
+    {
+      "id": "pth-1305",
+      "sku": "PTH-1305",
+      "cat": "beds",
+      "name_en": "Activated Bamboo Charcoal Dog Pee Pads",
+      "name_zh": "竹炭活性炭宠物尿垫",
+      "short_en": "Six-layer absorbent training pads with bamboo charcoal, 100 per pack.",
+      "short_zh": "六层竹炭吸收尿垫，每包100片。",
+      "description_en": "Six-layer disposable pee pads combining non-woven fabric, bamboo charcoal absorbent paper, polymer absorbent, fluff pulp, virgin wood pulp and PE backing. Bamboo charcoal helps control odour. Available in 45×60 cm and 60×90 cm, 100 pieces per pack.",
+      "description_zh": "六层一次性尿垫，由无纺布、竹炭吸收纸、高分子吸收体、绒毛浆、原生木浆及PE底膜构成，竹炭有助于除味。规格45×60cm与60×90cm，每包100片。",
+      "specs": [
+        {
+          "k": "Model",
+          "v": "PTH-1305"
+        },
+        {
+          "k": "Layers",
+          "v": "6-layer"
+        },
+        {
+          "k": "Material",
+          "v": "Non-woven fabric + Bamboo charcoal absorbent paper + Polymer absorbent + Fluff pulp + Virgin wood pulp + PE"
+        },
+        {
+          "k": "Size",
+          "v": "45×60 cm / 60×90 cm"
+        },
+        {
+          "k": "Quantity",
+          "v": "100 pcs"
+        }
+      ],
+      "moq": "",
+      "img": "assets/products/pth-1305.jpg",
+      "images": [
+        "assets/products/pth-1305.jpg"
+      ],
+      "featured": false
+    },
+    {
+      "id": "pth-1605",
+      "sku": "PTH-1605",
+      "cat": "rehab",
+      "name_en": "Halo Collar",
+      "name_zh": "盲犬导向项圈",
+      "short_en": "Soft halo collar for blind pets, four neck sizes from 22 to 49 cm.",
+      "short_zh": "盲犬导向软项圈，四种颈围22–49cm。",
+      "description_en": "A padded halo collar that helps blind or visually impaired pets navigate obstacles. Made of Oxford fabric and rubber, with neck sizes from 22 cm to 49 cm to suit small and large dogs.",
+      "description_zh": "软质导向项圈，帮助失明或视力不佳的宠物感知障碍物、安全活动。牛津布+橡胶材质，颈围22–49cm，适合小型至大型犬。",
+      "specs": [
+        {
+          "k": "Model",
+          "v": "PTH-1605"
+        },
+        {
+          "k": "Color",
+          "v": "Gray"
+        },
+        {
+          "k": "Material",
+          "v": "Oxford fabric + Rubber"
+        },
+        {
+          "k": "Size",
+          "v": "M / L / XL / XXL"
+        },
+        {
+          "k": "M",
+          "v": "22-30 cm (7.1-10.2 in)"
+        },
+        {
+          "k": "L",
+          "v": "24-33 cm (9.4-13 in)"
+        },
+        {
+          "k": "XL",
+          "v": "32-40 cm (12.6-15.7 in)"
+        },
+        {
+          "k": "XXL",
+          "v": "40-49 cm (15.7-19.3 in)"
+        }
+      ],
+      "moq": "",
+      "img": "assets/products/pth-1605.jpg",
+      "images": [
+        "assets/products/pth-1605.jpg"
+      ],
+      "featured": false
+    },
+    {
+      "id": "pth-1607",
+      "sku": "PTH-1607",
+      "cat": "rehab",
+      "name_en": "Drop Foot Brace",
+      "name_zh": "垂足护具",
+      "short_en": "Adjustable dacron drop-foot brace with four size ranges.",
+      "short_zh": "涤纶可调节垂足护具，四种尺码。",
+      "description_en": "A dacron-and-rubber brace that supports the paw and lower leg for pets with drop foot or knuckling. Four sizes cover leg circumferences from about 13 cm to 23 cm. Sold as a single brace, not a set of four.",
+      "description_zh": "涤纶+橡胶材质垂足护具，为垂足或关节弯曲的宠物提供足部与小腿支撑。四种尺码覆盖腿围约13–23cm。单只销售，非四只套装。",
+      "specs": [
+        {
+          "k": "Model",
+          "v": "PTH-1607"
+        },
+        {
+          "k": "Color",
+          "v": "Black+Orange / Black+Purple"
+        },
+        {
+          "k": "Material",
+          "v": "Dacron + Rubber"
+        },
+        {
+          "k": "Size",
+          "v": "S / M / L / XL"
+        },
+        {
+          "k": "S",
+          "v": "Leg 12.9-16.2 cm; W 6 cm, L 7 cm, H 11.9 cm"
+        },
+        {
+          "k": "M",
+          "v": "Leg 15.7-18.2 cm; W 6.5 cm, L 7.5 cm, H 12.4 cm"
+        },
+        {
+          "k": "L",
+          "v": "Leg 17.2-21.3 cm; W 7 cm, L 8 cm, H 13.4 cm"
+        },
+        {
+          "k": "XL",
+          "v": "Leg 18.7-23.3 cm; W 7.5 cm, L 8.5 cm, H 14.4 cm"
+        },
+        {
+          "k": "Note",
+          "v": "Single price, not 4 pcs price"
+        }
+      ],
+      "moq": "",
+      "img": "assets/products/pth-1607.jpg",
+      "images": [
+        "assets/products/pth-1607.jpg"
+      ],
+      "featured": false
+    },
+    {
+      "id": "pth-1608",
+      "sku": "PTH-1608",
+      "cat": "rehab",
+      "name_en": "Neoprene Drop Foot Brace",
+      "name_zh": "氯丁橡胶垂足护具",
+      "short_en": "Soft neoprene paw brace sized by leg width, four options.",
+      "short_zh": "软质氯丁橡胶足部护具，按腿宽分四码。",
+      "description_en": "A soft neoprene and rubber brace for pets with drop foot or weak paw position. Sized by width from 0-1.5 in up to 3.5-4 in, giving a gentle, comfortable fit for rehabilitation and daily walking.",
+      "description_zh": "氯丁橡胶+橡胶软质护具，适用于垂足或足部无力的宠物。按宽度分0–1.5英寸至3.5–4英寸四档，佩戴柔和舒适，适合康复与日常行走。",
+      "specs": [
+        {
+          "k": "Model",
+          "v": "PTH-1608"
+        },
+        {
+          "k": "Color",
+          "v": "Black"
+        },
+        {
+          "k": "Material",
+          "v": "Neoprene fabric + Rubber"
+        },
+        {
+          "k": "Size",
+          "v": "S / M / L / XL"
+        },
+        {
+          "k": "S",
+          "v": "0-1.5 in width"
+        },
+        {
+          "k": "M",
+          "v": "1.5-2 in width"
+        },
+        {
+          "k": "L",
+          "v": "2-3 in width"
+        },
+        {
+          "k": "XL",
+          "v": "3.5-4 in width"
+        },
+        {
+          "k": "Note",
+          "v": "Single price, not 4 pcs price"
+        }
+      ],
+      "moq": "",
+      "img": "assets/products/pth-1608.jpg",
+      "images": [
+        "assets/products/pth-1608.jpg"
+      ],
+      "featured": false
+    },
+    {
+      "id": "pth-1610",
+      "sku": "PTH-1610",
+      "cat": "rehab",
+      "name_en": "Dog Lift Harness",
+      "name_zh": "狗狗辅助起身背带",
+      "short_en": "Diving-material lift harness with neck, chest and belly support.",
+      "short_zh": "潜水料辅助背带，支撑颈部、胸部与腹部。",
+      "description_en": "A full-support lift harness made from diving material, designed to help senior, post-operative or weak dogs stand and walk. Four sizes give neck, chest and abdominal measurements from 32.5 cm up to 98 cm.",
+      "description_zh": "潜水料全身辅助背带，帮助年长、术后或体弱犬只站立与行走。四种尺码，颈围、胸围与腹围覆盖32.5–98cm。",
+      "specs": [
+        {
+          "k": "Model",
+          "v": "PTH-1610"
+        },
+        {
+          "k": "Color",
+          "v": "Gray"
+        },
+        {
+          "k": "Material",
+          "v": "Diving material"
+        },
+        {
+          "k": "Size",
+          "v": "S / M / L / XL"
+        },
+        {
+          "k": "S",
+          "v": "Neck 32.5-44 cm / Chest 53-66 cm / Abdomen 37-48 cm"
+        },
+        {
+          "k": "M",
+          "v": "Neck 41-56 cm / Chest 59-76 cm / Abdomen 45-56 cm"
+        },
+        {
+          "k": "L",
+          "v": "Neck 52-75 cm / Chest 68-87 cm / Abdomen 56-67 cm"
+        },
+        {
+          "k": "XL",
+          "v": "Neck 58-82 cm / Chest 81-98 cm / Abdomen 63-78 cm"
+        }
+      ],
+      "moq": "",
+      "img": "assets/products/pth-1610.jpg",
+      "images": [
+        "assets/products/pth-1610.jpg"
+      ],
+      "featured": false
+    },
+    {
+      "id": "pth-1611",
+      "sku": "PTH-1611",
+      "cat": "rehab",
+      "name_en": "Polyester Dog Lift Harness",
+      "name_zh": "涤纶狗狗辅助起身背带",
+      "short_en": "Lightweight polyester lift harness in five sizes for 9-50 kg dogs.",
+      "short_zh": "轻量涤纶辅助背带，五种尺码适用9–50kg犬只。",
+      "description_en": "A lightweight polyester lift harness that supports the chest and belly while helping dogs rise and move. Five sizes cover dogs from about 9 kg up to over 50 kg, with both metric and imperial measurements.",
+      "description_zh": "轻量涤纶辅助背带，支撑胸腹部，帮助犬只起身与移动。五种尺码适用约9kg至50kg以上犬只，同时提供公制与英制尺寸。",
+      "specs": [
+        {
+          "k": "Model",
+          "v": "PTH-1611"
+        },
+        {
+          "k": "Color",
+          "v": "Black"
+        },
+        {
+          "k": "Material",
+          "v": "Polyester"
+        },
+        {
+          "k": "Size",
+          "v": "S / M / L / XL / XXL"
+        },
+        {
+          "k": "S",
+          "v": "L 22 cm / Chest 45.7-50.8 cm / 9.5-13.6 kg"
+        },
+        {
+          "k": "M",
+          "v": "L 27.9 cm / Chest 55.8-63.5 cm / 15.9-20.4 kg"
+        },
+        {
+          "k": "L",
+          "v": "L 30 cm / Chest 66-73.7 cm / 20.9-29.5 kg"
+        },
+        {
+          "k": "XL",
+          "v": "L 34 cm / Chest 76.2-88.9 cm / 29.9-50.3 kg"
+        },
+        {
+          "k": "XXL",
+          "v": "L 37 cm / Chest 91.4-99.1 cm / over 50.3 kg"
+        }
+      ],
+      "moq": "",
+      "img": "assets/products/pth-1611.jpg",
+      "images": [
+        "assets/products/pth-1611.jpg"
+      ],
+      "featured": false
+    },
+    {
+      "id": "pth-1612",
+      "sku": "PTH-1612",
+      "cat": "rehab",
+      "name_en": "Dog Cervical Collar",
+      "name_zh": "狗狗颈椎护具",
+      "short_en": "Padded cervical collar for neck support, four neck sizes.",
+      "short_zh": "颈椎支撑护具，四种颈围可选。",
+      "description_en": "A cervical collar that restricts neck movement and supports recovery after injury or surgery. Made of dacron, with neck circumferences from 13 to 28 inches and neck lengths from 5.5 to 7 inches.",
+      "description_zh": "颈椎护具，限制颈部活动、辅助受伤或术后恢复。涤纶材质，颈围13–28英寸，颈高5.5–7英寸。",
+      "specs": [
+        {
+          "k": "Model",
+          "v": "PTH-1612"
+        },
+        {
+          "k": "Color",
+          "v": "Black"
+        },
+        {
+          "k": "Material",
+          "v": "Dacron"
+        },
+        {
+          "k": "Size",
+          "v": "S / M / XL / XXL"
+        },
+        {
+          "k": "S",
+          "v": "Neck 13-17 in / Length 5.5 in"
+        },
+        {
+          "k": "M",
+          "v": "Neck 17-22 in / Length 6 in"
+        },
+        {
+          "k": "XL",
+          "v": "Neck 22-26 in / Length 6.8 in"
+        },
+        {
+          "k": "XXL",
+          "v": "Neck 23-28 in / Length 7 in"
+        }
+      ],
+      "moq": "",
+      "img": "assets/products/pth-1612.jpg",
+      "images": [
+        "assets/products/pth-1612.jpg"
+      ],
+      "featured": false
+    },
+    {
+      "id": "pth-s41",
+      "sku": "PTH-S41",
+      "cat": "rehab",
+      "name_en": "Female Dog Diaper",
+      "name_zh": "母犬生理裤",
+      "short_en": "Reusable female dog diaper in five sizes and three colours.",
+      "short_zh": "可重复使用的母犬生理裤，五色三色可选。",
+      "description_en": "A washable diaper for female dogs in heat, with incontinence or during recovery. Made of cotton and dacron, five sizes fit abdominal circumferences from 30 cm to 100 cm.",
+      "description_zh": "可反复清洗的母犬生理裤，适用于发情期、失禁或术后护理。棉+涤纶材质，五种尺码适用腹围30–100cm。",
+      "specs": [
+        {
+          "k": "Model",
+          "v": "PTH-S41"
+        },
+        {
+          "k": "Color",
+          "v": "Black / Purple / Gray"
+        },
+        {
+          "k": "Material",
+          "v": "Cotton + Dacron"
+        },
+        {
+          "k": "Size",
+          "v": "S / M / L / XL / XXL"
+        },
+        {
+          "k": "S",
+          "v": "Abdomen 30-45 cm"
+        },
+        {
+          "k": "M",
+          "v": "Abdomen 40-55 cm"
+        },
+        {
+          "k": "L",
+          "v": "Abdomen 48-65 cm"
+        },
+        {
+          "k": "XL",
+          "v": "Abdomen 60-82 cm"
+        },
+        {
+          "k": "XXL",
+          "v": "Abdomen 82-100 cm"
+        }
+      ],
+      "moq": "",
+      "img": "assets/products/pth-s41.jpg",
+      "images": [
+        "assets/products/pth-s41.jpg"
+      ],
+      "featured": false
+    },
+    {
+      "id": "pth-s42",
+      "sku": "PTH-S42",
+      "cat": "rehab",
+      "name_en": "Male Dog Diaper",
+      "name_zh": "公犬尿裤",
+      "short_en": "Reusable male dog diaper sized by abdominal circumference.",
+      "short_zh": "可重复使用的公犬尿裤，按腹围分码。",
+      "description_en": "A washable diaper designed for male dogs with marking or incontinence issues. Cotton and dacron construction, four sizes fit abdominal circumferences from 32 cm to 75 cm.",
+      "description_zh": "为标记行为或失禁公犬设计的可清洗尿裤。棉+涤纶材质，四种尺码适用腹围32–75cm。",
+      "specs": [
+        {
+          "k": "Model",
+          "v": "PTH-S42"
+        },
+        {
+          "k": "Color",
+          "v": "Black / Green / Gray"
+        },
+        {
+          "k": "Material",
+          "v": "Cotton + Dacron"
+        },
+        {
+          "k": "Size",
+          "v": "S / M / L / XL"
+        },
+        {
+          "k": "S",
+          "v": "Abdomen 32-41 cm"
+        },
+        {
+          "k": "M",
+          "v": "Abdomen 42-50 cm"
+        },
+        {
+          "k": "L",
+          "v": "Abdomen 50-62 cm"
+        },
+        {
+          "k": "XL",
+          "v": "Abdomen 62-75 cm"
+        }
+      ],
+      "moq": "",
+      "img": "assets/products/pth-s42.jpg",
+      "images": [
+        "assets/products/pth-s42.jpg"
+      ],
+      "featured": false
     }
   ]
 }
