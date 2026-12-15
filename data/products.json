@@ -6,13 +6,10 @@
       "cat": "carriers",
       "name_en": "Pet Carrier Backpack",
       "name_zh": "宠物外出双肩包",
-      "name_ru": "Сумка-рюкзак для питомца",
-      "short_en": "Khaki and grey backpack carrier in oxford cloth with a fold-flat body.",
+      "short_en": "Khaki and gray backpack carrier in oxford cloth with a fold-flat body.",
       "short_zh": "卡其/灰色牛津布双肩外出包，可折叠收纳。",
-      "short_ru": "Рюкзак-переноска из оксфорда, хаки и серый, складывается плоско.",
-      "description_en": "A soft backpack carrier made from oxford cloth with a polyester lining. The body folds down to 36 x 32 x 7 cm for easy storage and shipping. Supplied in khaki and grey.",
+      "description_en": "A soft backpack carrier made from oxford cloth with a polyester lining. The body folds down to 36 × 32 × 7 cm for easy storage and shipping. Supplied in khaki and gray.",
       "description_zh": "牛津布面料、涤纶内里的软质双肩外出包，可折叠至 36×32×7cm，便于收纳与运输。提供卡其、灰两色。",
-      "description_ru": "Мягкая сумка-рюкзак из оксфордской ткани на полиэстеровой подкладке. Складывается до 36 x 32 x 7 см. Цвета: хаки и серый.",
       "specs": [
         {
           "k": "Model",
@@ -28,15 +25,15 @@
         },
         {
           "k": "Bag size",
-          "v": "36×25×32cm"
+          "v": "36 × 25 × 32 cm"
         },
         {
           "k": "Folded size",
-          "v": "36×32×7cm"
+          "v": "36 × 32 × 7 cm"
         },
         {
           "k": "N.W.",
-          "v": "1KG"
+          "v": "1 kg"
         }
       ],
       "moq": "",
@@ -52,13 +49,10 @@
       "cat": "carriers",
       "name_en": "Foldable Pet Carrier",
       "name_zh": "可折叠宠物手提包",
-      "name_ru": "Складная переноска",
       "short_en": "Beige and coffee PU leather carrier that folds flat.",
       "short_zh": "米色配咖啡色 PU 皮革手提包，可折叠。",
-      "short_ru": "Складная переноска из PU-кожи, бежевая с кофейным.",
       "description_en": "A foldable pet carrier in PU leather, finished in a beige and coffee two-tone combination. Clean seams and a structured shape make it a smart retail line.",
       "description_zh": "PU 皮革可折叠宠物手提包，米色与咖啡色拼色，走线工整、版型挺括，适合门店零售陈列。",
-      "description_ru": "Складная переноска из PU-кожи в бежево-кофейной расцветке. Аккуратные швы и жёсткая форма для розничной витрины.",
       "specs": [
         {
           "k": "Model",
@@ -74,11 +68,11 @@
         },
         {
           "k": "Bag size",
-          "v": "40×33×30cm"
+          "v": "40 × 33 × 30 cm"
         },
         {
           "k": "N.W.",
-          "v": "1.1KG"
+          "v": "1.1 kg"
         }
       ],
       "moq": "",
@@ -94,13 +88,10 @@
       "cat": "carriers",
       "name_en": "Expandable Pet Backpack",
       "name_zh": "可扩容宠物双肩包",
-      "name_ru": "Расширяемый рюкзак-переноска",
       "short_en": "Expandable shell backpack with a zip-out mesh section.",
       "short_zh": "带拉链式网布扩容仓的硬壳双肩包。",
-      "short_ru": "Рюкзак-переноска с раскладным сетчатым отсеком на молнии.",
       "description_en": "An expandable pet backpack built from eco-friendly PC and oxford cloth. Unzip the side to open out a mesh extension that gives the pet more room, then zip it flat for transport.",
       "description_zh": "环保 PC 与牛津布打造的可扩容双肩包，拉开侧边拉链即可展开网布扩容仓，增加宠物活动空间；收起后便于携带运输。",
-      "description_ru": "Расширяемый рюкзак из экологичного PC и оксфорда. Боковой отсек на молнии раскрывается в сетчатое расширение.",
       "specs": [
         {
           "k": "Model",
@@ -116,15 +107,15 @@
         },
         {
           "k": "Bag size",
-          "v": "32×82×44cm"
+          "v": "32 × 82 × 44 cm"
         },
         {
           "k": "Package size",
-          "v": "44×32×18cm"
+          "v": "44 × 32 × 18 cm"
         },
         {
           "k": "N.W.",
-          "v": "1KG"
+          "v": "1 kg"
         }
       ],
       "moq": "",
@@ -140,13 +131,10 @@
       "cat": "carriers",
       "name_en": "Transparent Pet Backpack",
       "name_zh": "透明宠物双肩包",
-      "name_ru": "Прозрачный рюкзак-переноска",
-      "short_en": "Clear-window backpack with ventilation holes, four colours.",
+      "short_en": "Clear-window backpack with ventilation holes, four colors.",
       "short_zh": "全景透明视窗双肩包，带透气孔，四色可选。",
-      "short_ru": "Рюкзак с прозрачным окном и вентиляцией, четыре цвета.",
       "description_en": "A transparent pet backpack made from eco-friendly PC and oxford cloth. The clear front panel gives pets a full view out while ventilation holes keep air moving inside.",
       "description_zh": "环保 PC 与牛津布透明双肩包，全景视窗让宠物视野开阔，透气孔保持仓内空气流通。",
-      "description_ru": "Прозрачный рюкзак из экологичного PC и оксфорда. Панорамное окно и вентиляционные отверстия.",
       "specs": [
         {
           "k": "Model",
@@ -162,15 +150,15 @@
         },
         {
           "k": "Bag size",
-          "v": "31×28×42cm"
+          "v": "31 × 28 × 42 cm"
         },
         {
           "k": "Package size",
-          "v": "32×43×17cm"
+          "v": "32 × 43 × 17 cm"
         },
         {
           "k": "N.W.",
-          "v": "1.3KG"
+          "v": "1.3 kg"
         }
       ],
       "moq": "",
@@ -184,15 +172,12 @@
       "id": "pth-1105",
       "sku": "PTH-1105",
       "cat": "carriers",
-      "name_en": "Car-mounted Dual-compartment Pet Carrier",
+      "name_en": "Dual-Compartment Car Pet Carrier",
       "name_zh": "车载双舱宠物包",
-      "name_ru": "Автомобильная переноска на 2 отделения",
-      "short_en": "Two-compartment car carrier, 100 x 50 x 50 cm, folds flat.",
+      "short_en": "Two-compartment car carrier, 100 × 50 × 50 cm, folds flat.",
       "short_zh": "车载双舱宠物包，100×50×50cm，可折叠。",
-      "short_ru": "Автопереноска с двумя отделениями 100 x 50 x 50 см, складная.",
-      "description_en": "A car-mounted carrier with two separate compartments, built from oxford cloth with a polyester lining. It opens to 100 x 50 x 50 cm and folds down to just 8 cm thick.",
+      "description_en": "A car carrier with two separate compartments, built from oxford cloth with a polyester lining. It opens to 100 × 50 × 50 cm and folds down to just 8 cm thick.",
       "description_zh": "牛津布（涤纶内里）车载双舱宠物包，展开 100×50×50cm，可分隔两只宠物；折叠后仅 8cm 厚。",
-      "description_ru": "Автомобильная переноска с двумя отделениями из оксфорда на полиэстере. Раскладывается до 100 x 50 x 50 см, складывается до 8 см.",
       "specs": [
         {
           "k": "Model",
@@ -208,15 +193,15 @@
         },
         {
           "k": "Carrier size",
-          "v": "100×50×50cm"
+          "v": "100 × 50 × 50 cm"
         },
         {
           "k": "Folded size",
-          "v": "50×50×8cm"
+          "v": "50 × 50 × 8 cm"
         },
         {
           "k": "N.W.",
-          "v": "3.4KG"
+          "v": "3.4 kg"
         }
       ],
       "moq": "",
@@ -232,13 +217,10 @@
       "cat": "carriers",
       "name_en": "Hard-Sided Pet Carrier",
       "name_zh": "硬壳宠物航空箱",
-      "name_ru": "Жёсткая переноска",
-      "short_en": "PP + ABS hard-sided carrier in three two-tone colourways.",
+      "short_en": "PP + ABS hard-sided carrier in three two-tone colorways.",
       "short_zh": "PP+ABS 硬壳航空箱，三种拼色可选。",
-      "short_ru": "Жёсткая переноска из PP+ABS в трёх двухцветных расцветках.",
       "description_en": "A hard-sided pet carrier moulded from PP and ABS plastic, with a rigid shell, ventilation grille and carry handle. Rated for pets under 6 kg.",
       "description_zh": "PP+ABS 注塑硬壳宠物航空箱，结构坚固，带通风栅格与提手，适用 6kg 以下宠物。",
-      "description_ru": "Жёсткая переноска из PP и ABS с вентиляционной решёткой и ручкой. Для питомцев до 6 кг.",
       "specs": [
         {
           "k": "Model",
@@ -254,19 +236,19 @@
         },
         {
           "k": "Carrier size",
-          "v": "49×32×32cm"
+          "v": "49 × 32 × 32 cm"
         },
         {
           "k": "Package size",
-          "v": "50×21×34cm"
+          "v": "50 × 21 × 34 cm"
         },
         {
           "k": "N.W./G.W.",
-          "v": "2.1KG/2.2KG"
+          "v": "2.1 kg/2.2 kg"
         },
         {
           "k": "Pet",
-          "v": "<6KG pet"
+          "v": "under 6 kg"
         }
       ],
       "moq": "",
@@ -282,13 +264,10 @@
       "cat": "carriers",
       "name_en": "Hard-Sided Pet Carrier (Creamy Yellow)",
       "name_zh": "硬壳宠物航空箱（奶油黄）",
-      "name_ru": "Жёсткая переноска (кремово-жёлтая)",
       "short_en": "Creamy-yellow PP hard-sided carrier for pets under 6 kg.",
       "short_zh": "奶油黄色 PP 硬壳航空箱，适用 6kg 以下宠物。",
-      "short_ru": "Кремово-жёлтая жёсткая переноска из PP для питомцев до 6 кг.",
       "description_en": "A lightweight PP hard-sided carrier in creamy yellow, with a vented grille and a top carry handle. Its lower 1.1 kg net weight makes it economical to ship.",
       "description_zh": "奶油黄色 PP 硬壳航空箱，带通风栅格与顶部提手，净重仅 1.1kg，运输成本更低。",
-      "description_ru": "Лёгкая жёсткая переноска из PP кремово-жёлтого цвета с вентиляцией и верхней ручкой. Вес нетто 1,1 кг.",
       "specs": [
         {
           "k": "Model",
@@ -304,19 +283,19 @@
         },
         {
           "k": "Carrier size",
-          "v": "48×30×30cm"
+          "v": "48 × 30 × 30 cm"
         },
         {
           "k": "Package size",
-          "v": "50×21×34cm"
+          "v": "50 × 21 × 34 cm"
         },
         {
           "k": "N.W./G.W.",
-          "v": "1.1KG/1.8KG"
+          "v": "1.1 kg/1.8 kg"
         },
         {
           "k": "Pet",
-          "v": "<6KG pet"
+          "v": "under 6 kg"
         }
       ],
       "moq": "",
@@ -332,13 +311,10 @@
       "cat": "carriers",
       "name_en": "Transparent Pet Carrier with Rolling Wheels",
       "name_zh": "透明带轮宠物拉杆箱",
-      "name_ru": "Прозрачная переноска на колёсах",
       "short_en": "Clear dome carrier on wheels with a telescopic handle.",
       "short_zh": "全景透明穹顶拉杆箱，带伸缩拉杆与滚轮。",
-      "short_ru": "Прозрачная переноска-купол на колёсах с выдвижной ручкой.",
       "description_en": "A rolling transparent carrier built from eco-friendly PC and PP. The clear dome gives pets a panoramic view, while the telescopic handle and wheels take the weight off your shoulder.",
       "description_zh": "环保 PC+PP 全景透明拉杆箱，穹顶视窗视野开阔，伸缩拉杆配滚轮，出行更省力。",
-      "description_ru": "Прозрачная переноска из экологичного PC и PP на колёсах, с выдвижной ручкой и панорамным куполом.",
       "specs": [
         {
           "k": "Model",
@@ -354,15 +330,15 @@
         },
         {
           "k": "Carrier size",
-          "v": "43×24×42cm"
+          "v": "43 × 24 × 42 cm"
         },
         {
           "k": "Package size",
-          "v": "50×30×40cm"
+          "v": "50 × 30 × 40 cm"
         },
         {
           "k": "N.W./G.W.",
-          "v": "2.7KG/3.9KG"
+          "v": "2.7 kg / 3.9 kg"
         }
       ],
       "moq": "",
@@ -376,15 +352,12 @@
       "id": "pth-1109",
       "sku": "PTH-1109",
       "cat": "carriers",
-      "name_en": "Rattan Plaited Pet Carrier with Rolling Wheels",
+      "name_en": "Rattan Woven Pet Carrier with Wheels",
       "name_zh": "藤编带轮宠物拉杆箱",
-      "name_ru": "Плетёная переноска на колёсах",
-      "short_en": "Hand-plaited PE rattan carrier with wheels and pull handle.",
+      "short_en": "Hand-woven PE rattan carrier with wheels and a pull handle.",
       "short_zh": "PE 藤编手工编织拉杆箱，带滚轮与拉杆。",
-      "short_ru": "Плетёная из PE-ротанга переноска на колёсах с ручкой.",
       "description_en": "A rolling carrier woven from PE rattan, with a distinctive cat-ear silhouette and a telescopic handle. A decorative piece that works as furniture as well as transport.",
       "description_zh": "PE 藤编手工编织拉杆箱，猫耳造型别致，配伸缩拉杆与滚轮，既可出行使用也可作家居摆件。",
-      "description_ru": "Переноска из PE-ротанга с силуэтом кошачьих ушек, колёсами и выдвижной ручкой.",
       "specs": [
         {
           "k": "Model",
@@ -400,15 +373,15 @@
         },
         {
           "k": "Carrier size",
-          "v": "45×48×30cm"
+          "v": "45 × 48 × 30 cm"
         },
         {
           "k": "Package size",
-          "v": "45×50×35cm"
+          "v": "45 × 50 × 35 cm"
         },
         {
           "k": "N.W./G.W.",
-          "v": "4KG/4.5KG"
+          "v": "4 kg / 4.5 kg"
         }
       ],
       "moq": "",
@@ -422,15 +395,12 @@
       "id": "pth-1110",
       "sku": "PTH-1110",
       "cat": "carriers",
-      "name_en": "Hard Shell Pet Carrier with Wheels",
+      "name_en": "Hard-Shell Pet Carrier with Telescopic Handle",
       "name_zh": "硬壳带轮宠物拉杆箱",
-      "name_ru": "Жёсткая переноска на колёсах",
-      "short_en": "Off-white ABS trolley carrier with an alloy pull rod.",
+      "short_en": "Off-white ABS hard-shell carrier with a telescopic handle.",
       "short_zh": "米白色 ABS 硬壳拉杆箱，配铝合金拉杆。",
-      "short_ru": "Жёсткая переноска-тележка из ABS с алюминиевой ручкой.",
-      "description_en": "A hard shell trolley carrier moulded from ABS with an alloy pull rod that extends to 94.5 cm. Rated for dogs under 7.5 kg or cats under 10 kg.",
+      "description_en": "A hard-shell trolley carrier moulded from ABS with a telescopic handle that extends to 94.5 cm. Rated for dogs under 7.5 kg or cats under 10 kg.",
       "description_zh": "ABS 硬壳拉杆箱配铝合金拉杆（最大高度 94.5cm），适用 7.5kg 以下犬或 10kg 以下猫。",
-      "description_ru": "Жёсткая переноска из ABS с выдвижной ручкой до 94,5 см. Для собак до 7,5 кг или кошек до 10 кг.",
       "specs": [
         {
           "k": "Model",
@@ -442,23 +412,23 @@
         },
         {
           "k": "Material",
-          "v": "ABS Plastic+Alloy pull rod"
+          "v": "ABS Plastic+Telescopic handle"
         },
         {
           "k": "Carrier size",
-          "v": "51×29.5×51cm (Max height 94.5cm)"
+          "v": "51 × 29.5 × 51 cm (Max height 94.5cm)"
         },
         {
           "k": "Package size",
-          "v": "50×21×34cm"
+          "v": "50 × 21 × 34 cm"
         },
         {
           "k": "G.W.",
-          "v": "5.3KG"
+          "v": "5.3 kg"
         },
         {
           "k": "Pet",
-          "v": "<7.5KG dog or <10KG cat"
+          "v": "dogs under 7.5 kg / cats under 10 kg"
         }
       ],
       "moq": "",
@@ -474,13 +444,10 @@
       "cat": "carriers",
       "name_en": "Foldable Pet Carrier with Wheels",
       "name_zh": "可折叠带轮宠物拉杆包",
-      "name_ru": "Складная переноска на колёсах",
-      "short_en": "Foldable wheeled carrier with aluminium and steel frame.",
+      "short_en": "Foldable wheeled carrier with aluminum and steel frame.",
       "short_zh": "可折叠带轮宠物包，铝合金管与钢丝框架。",
-      "short_ru": "Складная переноска на колёсах с алюминиевым и стальным каркасом.",
-      "description_en": "A foldable carrier on wheels, built from oxford cloth and PVC over a steel wire and aluminium pipe frame. Soft-sided for storage yet stiff enough to roll.",
+      "description_en": "A foldable carrier on wheels, built from oxford cloth and PVC over a steel wire and aluminum frame. Soft-sided for storage yet stiff enough to roll.",
       "description_zh": "牛津布+PVC 软箱配钢丝与铝合金管框架，可折叠收纳，展开后挺括可拖行。",
-      "description_ru": "Складная переноска из оксфорда и ПВХ на каркасе из стальной проволоки и алюминиевых труб.",
       "specs": [
         {
           "k": "Model",
@@ -492,11 +459,11 @@
         },
         {
           "k": "Carrier size",
-          "v": "61×33×35cm"
+          "v": "61 × 33 × 35 cm"
         },
         {
           "k": "N.W.",
-          "v": "3.2KG"
+          "v": "3.2 kg"
         }
       ],
       "moq": "",
@@ -512,13 +479,10 @@
       "cat": "carriers",
       "name_en": "Pet Chest Bag",
       "name_zh": "宠物胸前背包",
-      "name_ru": "Нагрудная сумка для питомца",
       "short_en": "Pink and blue canvas chest bag in three sizes.",
       "short_zh": "粉蓝拼色帆布胸前背包，三种尺码。",
-      "short_ru": "Розово-голубая нагрудная сумка из холста, три размера.",
-      "description_en": "A canvas chest bag for carrying small pets hands-free, in a pink and blue colourway. Three sizes cover pets from 2 kg to 9 kg.",
+      "description_en": "A canvas chest bag for carrying small pets hands-free, in a pink and blue colorway. Three sizes cover pets from 2 to 9 kg.",
       "description_zh": "粉蓝拼色帆布胸前背包，解放双手携带小型宠物；三种尺码覆盖 2–9kg 宠物。",
-      "description_ru": "Нагрудная сумка из холста розово-голубого цвета. Три размера для питомцев от 2 до 9 кг.",
       "specs": [
         {
           "k": "Model",
@@ -538,15 +502,15 @@
         },
         {
           "k": "M",
-          "v": "52×32cm (2kg-3kg pet)"
+          "v": "52 × 32 cm (2–3 kg)"
         },
         {
           "k": "L",
-          "v": "56×37cm (3kg-6kg pet)"
+          "v": "56 × 37 cm (3–6 kg)"
         },
         {
           "k": "XL",
-          "v": "64×42cm (6kg-9kg pet)"
+          "v": "64 × 42 cm (6–9 kg)"
         }
       ],
       "moq": "",
@@ -562,13 +526,10 @@
       "cat": "beds",
       "name_en": "Pet Bed",
       "name_zh": "熊形宠物窝",
-      "name_ru": "Лежанка для питомца",
       "short_en": "Round hooded bed with a bear-shaped bolster, 52 x 52 x 22 cm.",
       "short_zh": "圆形半包围熊形宠物窝，52×52×22cm。",
-      "short_ru": "Круглая лежанка с бортиком в виде медведя, 52 x 52 x 22 см.",
-      "description_en": "A round bed with a plush bear-shaped bolster wrapping a striped cushioned base. Filled with polyester, PP cotton and sponge for a soft, supportive rest.",
+      "description_en": "A round bed with a plush bear-shaped bolster wrapping a striped cushioned base. Filled with polyester, polyester fiberfill and sponge for a soft, supportive rest.",
       "description_zh": "条纹软垫配毛绒熊形围边，半包围设计带来安全感；聚酯纤维+PP棉+海绵填充，柔软有支撑。",
-      "description_ru": "Круглая лежанка с плюшевым бортиком-медведем и полосатой подушкой. Наполнитель: полиэстер, ПП-вата и поролон.",
       "specs": [
         {
           "k": "Model",
@@ -576,19 +537,19 @@
         },
         {
           "k": "Material",
-          "v": "Polyester+PP cotton+Sponge"
+          "v": "Polyester+polyester fiberfill+Sponge"
         },
         {
           "k": "Bed size",
-          "v": "52×52×22cm"
+          "v": "52 × 52 × 22 cm"
         },
         {
           "k": "G.W.",
-          "v": "0.65kg"
+          "v": "0.65 kg"
         },
         {
           "k": "Pet",
-          "v": "<6.5KG"
+          "v": "under 6.5 kg"
         }
       ],
       "moq": "",
@@ -602,15 +563,12 @@
       "id": "pth-1202",
       "sku": "PTH-1202",
       "cat": "beds",
-      "name_en": "Rattan Plaited Pet Bed",
+      "name_en": "Woven Rattan Pet Bed",
       "name_zh": "藤编宠物床",
-      "name_ru": "Плетёная лежанка",
-      "short_en": "Rattan-plaited round bed with a cotton and linen cushion.",
+      "short_en": "Hand-woven rattan round bed with a removable cotton and linen cushion.",
       "short_zh": "藤编圆形宠物床，配棉麻软垫。",
-      "short_ru": "Круглая плетёная лежанка с подушкой из хлопка и льна.",
-      "description_en": "A raised round bed woven from PE rattan with a removable cotton and linen cushion. Available in three diameters and two colourways.",
+      "description_en": "A raised round bed woven from PE rattan with a removable cotton and linen cushion. Available in three diameters and two colorways.",
       "description_zh": "PE 藤编架高圆床，配可拆洗棉麻软垫，三种直径、两色可选。",
-      "description_ru": "Приподнятая круглая лежанка из PE-ротанга со съёмной подушкой из хлопка и льна. Три диаметра.",
       "specs": [
         {
           "k": "Model",
@@ -634,7 +592,7 @@
         },
         {
           "k": "Weight",
-          "v": "0.45KG/0.6KG/0.7KG"
+          "v": "0.45 kg/0.6 kg/0.7 kg"
         }
       ],
       "moq": "",
@@ -650,13 +608,10 @@
       "cat": "beds",
       "name_en": "Pet Mat",
       "name_zh": "宠物垫",
-      "name_ru": "Коврик для питомца",
       "short_en": "Yellow flannel and faux lambswool mat in three sizes.",
       "short_zh": "黄色法兰绒+仿羊羔绒宠物垫，三种尺寸。",
-      "short_ru": "Жёлтый коврик из фланели и искусственной овчины, три размера.",
-      "description_en": "A quilted pet mat with a flannel top and faux lambswool reverse, printed with a biscuit pattern. Three sizes from 50 x 35 cm up to 105 x 70 cm.",
+      "description_en": "A quilted pet mat with a flannel top and faux lambswool reverse, printed with a biscuit pattern. Three sizes from 50 × 35 cm up to 105 × 70 cm.",
       "description_zh": "法兰绒面+仿羊羔绒底绗缝宠物垫，饼干图案，三种尺寸 50×35cm 至 105×70cm。",
-      "description_ru": "Стёганый коврик: фланель и искусственная овчина, рисунок «печенье». Размеры от 50 x 35 до 105 x 70 см.",
       "specs": [
         {
           "k": "Model",
@@ -676,7 +631,7 @@
         },
         {
           "k": "Size detail",
-          "v": "M(50×35cm) / L(70×50cm) / XL(105×70cm)"
+          "v": "M(50 × 35 cm) / L(70 × 50 cm) / XL(105 × 70 cm)"
         }
       ],
       "moq": "",
@@ -692,13 +647,10 @@
       "cat": "fences",
       "name_en": "Pet Retractable Fence",
       "name_zh": "可伸缩宠物围栏",
-      "name_ru": "Выдвижной заборчик для питомцев",
       "short_en": "White PVC retractable fence, 100 cm high x 200 cm wide.",
       "short_zh": "白色 PVC 可伸缩围栏，高100cm×宽200cm。",
-      "short_ru": "Белый выдвижной заборчик из ПВХ, 100 см x 200 см.",
-      "description_en": "A retractable PVC pet fence that pulls out to 200 cm wide and stands 100 cm high, then rolls back into a compact 12 x 9 x 143 cm package. Sizes can be changed to order.",
+      "description_en": "A retractable PVC pet fence that pulls out to 200 cm wide and stands 100 cm high, then rolls back into a compact 12 × 9 × 143 cm package. Sizes can be changed to order.",
       "description_zh": "PVC 可伸缩围栏，展开宽 200cm、高 100cm，收回后包装仅 12×9×143cm；尺寸可按要求定制。",
-      "description_ru": "Выдвижной заборчик из ПВХ: 200 см в ширину, 100 см в высоту, упаковка 12 x 9 x 143 см. Размеры на заказ.",
       "specs": [
         {
           "k": "Model",
@@ -718,7 +670,7 @@
         },
         {
           "k": "Package size",
-          "v": "12×9×143cm"
+          "v": "12 × 9 × 143 cm"
         },
         {
           "k": "Note",
@@ -738,13 +690,10 @@
       "cat": "fences",
       "name_en": "Heavy Duty Dog Leash",
       "name_zh": "重型牵引绳",
-      "name_ru": "Усиленный поводок для собак",
-      "short_en": "Red and black braided nylon leash with alloy hardware.",
+      "short_en": "Red and black braided nylon leash with metal hardware.",
       "short_zh": "红黑编织尼龙重型牵引绳，配合金扣件。",
-      "short_ru": "Усиленный плетёный нейлоновый поводок красно-чёрный с фурнитурой из сплава.",
-      "description_en": "A heavy duty braided leash in nylon with alloy fittings, 1.2 m long and 1.5 cm thick, with a 30–40 cm collar loop. Built for dogs from 7 to 17 kg.",
+      "description_en": "A heavy-duty braided nylon leash with metal hardware, 1.2 m long and 1.5 cm thick, with a 30–40 cm collar loop. Built for dogs from 7 to 17 kg.",
       "description_zh": "尼龙编织+合金扣件，长 1.2m、绳径 1.5cm，颈圈 30–40cm，适用 7–17kg 犬只。",
-      "description_ru": "Плетёный нейлоновый поводок с фурнитурой из сплава: 1,2 м, толщина 1,5 см, петля 30–40 см. Для собак 7–17 кг.",
       "specs": [
         {
           "k": "Model",
@@ -760,7 +709,7 @@
         },
         {
           "k": "Material",
-          "v": "Nylon+Alloy"
+          "v": "Nylon + metal hardware"
         },
         {
           "k": "Length",
@@ -776,7 +725,7 @@
         },
         {
           "k": "Dog weight",
-          "v": "7KG-17KG"
+          "v": "7–17 kg"
         }
       ],
       "moq": "",
@@ -792,13 +741,10 @@
       "cat": "fences",
       "name_en": "Pet Running Leash with Reflective Stripe",
       "name_zh": "反光跑步牵引绳",
-      "name_ru": "Поводок для бега со светоотражателем",
       "short_en": "Hands-free running leash with reflective stripe and waist belt.",
       "short_zh": "带反光条的免手持跑步牵引绳，配腰包。",
-      "short_ru": "Поводок для бега со светоотражающей полосой и поясным ремнём.",
       "description_en": "A hands-free running leash in polyester with a reflective stripe, an adjustable 78–98 cm waist belt and a bungee section extending from 1.3 m to 1.7 m. Weighs 205 g.",
       "description_zh": "聚酯纤维免手持跑步牵引绳，带反光条、78–98cm 可调腰带，弹力段 1.3m 可延伸至 1.7m，重 205g。",
-      "description_ru": "Поводок для бега из полиэстера со светоотражателем, поясом 78–98 см и амортизатором 1,3–1,7 м. Вес 205 г.",
       "specs": [
         {
           "k": "Model",
@@ -830,7 +776,7 @@
         },
         {
           "k": "Package size",
-          "v": "18.5×14.5×5cm"
+          "v": "18.5 × 14.5 × 5 cm"
         }
       ],
       "moq": "",
@@ -844,15 +790,12 @@
       "id": "pth-1501",
       "sku": "PTH-1501",
       "cat": "apparel",
-      "name_en": "Winter Waterproof Dog Coat with Granular Cotton",
-      "name_zh": "冬季防水颗粒棉狗衣",
-      "name_ru": "Зимняя водоотталкивающая куртка для собак",
-      "short_en": "Four-leg waterproof coat filled with granular cotton.",
+      "name_en": "Insulated Waterproof Dog Coat",
+      "name_zh": "冬季防水保暖狗衣",
+      "short_en": "Four-leg waterproof coat with warm polyester padding.",
       "short_zh": "四脚防水狗衣，颗粒棉填充，四色可选。",
-      "short_ru": "Водоотталкивающий комбинезон на четыре лапы с гранулированным утеплителем.",
-      "description_en": "A full-coverage four-leg winter coat made from polyester with granular cotton padding. Four colours and sizes M through XXL cover most breeds.",
+      "description_en": "A full-coverage four-leg winter coat made from polyester with warm insulated padding. Four colors and sizes M through XXL cover most breeds.",
       "description_zh": "聚酯纤维四脚连体冬衣，颗粒棉填充，防风保暖；四色可选，M–XXL 覆盖多数犬种。",
-      "description_ru": "Зимний комбинезон из полиэстера с гранулированным утеплителем. Четыре цвета, размеры M–XXL.",
       "specs": [
         {
           "k": "Model",
@@ -868,7 +811,7 @@
         },
         {
           "k": "Material",
-          "v": "Polyester+granular cotton"
+          "v": "Polyester+insulated padding"
         }
       ],
       "moq": "",
@@ -882,15 +825,12 @@
       "id": "pth-1502",
       "sku": "PTH-1502",
       "cat": "apparel",
-      "name_en": "Winter Jacket with PP Cotton",
-      "name_zh": "PP棉冬季夹克",
-      "name_ru": "Зимняя куртка с ПП-ватой",
-      "short_en": "Three-proof winter jacket with reflective strip and PP cotton.",
+      "name_en": "Waterproof Insulated Winter Jacket",
+      "name_zh": "防水保暖冬季夹克",
+      "short_en": "Waterproof, windproof and stain-resistant jacket with a reflective strip.",
       "short_zh": "三防面料冬季夹克，反光条+PP棉填充。",
-      "short_ru": "Зимняя куртка из трёхзащитной ткани со светоотражателем и ПП-ватой.",
-      "description_en": "A winter jacket built from three-proof fabric (waterproof, oil-proof and stain-proof) with environmental protection PP cotton, a reflective strip and a soft waterproof zipper.",
+      "description_en": "A winter jacket built from waterproof, windproof and stain-resistant fabric with insulated padding, a reflective strip and a waterproof zipper.",
       "description_zh": "三防面料（防水/防油/防污）配环保 PP 棉、反光条与柔软防水拉链，冬季遛狗安全保暖。",
-      "description_ru": "Куртка из трёхзащитной ткани (вода, масло, пятна) с экологичной ПП-ватой, светоотражателем и мягкой влагозащитной молнией.",
       "specs": [
         {
           "k": "Model",
@@ -906,7 +846,7 @@
         },
         {
           "k": "Material",
-          "v": "Three-proof Fabric (Waterproof, oil-proof and stain-proof)+Environmental Protection PP Cotton+Reflective Strip+Soft Waterproof Zipper"
+          "v": "Waterproof, windproof & stain-resistant fabric+Recycled polyester padding+Reflective Strip+Waterproof zipper"
         }
       ],
       "moq": "",
@@ -922,13 +862,10 @@
       "cat": "apparel",
       "name_en": "Pet Down Jacket",
       "name_zh": "宠物羽绒服",
-      "name_ru": "Пуховик для питомца",
       "short_en": "Pink or blue hooded down jacket for pets up to 7 kg.",
       "short_zh": "粉/蓝连帽羽绒服，适用 7kg 以下宠物。",
-      "short_ru": "Розовый или голубой пуховик с капюшоном для питомцев до 7 кг.",
-      "description_en": "A hooded four-leg down jacket made from waterproof fabric filled with white duck down, with a grey quilted belly panel. Suitable for pets up to 7 kg.",
+      "description_en": "A hooded four-leg down jacket made from waterproof fabric filled with white duck down, with a gray quilted belly panel. Suitable for pets up to 7 kg.",
       "description_zh": "防水面料+白鸭绒填充的连帽四脚羽绒服，腹部灰色绗缝拼接，适用 7kg 以下宠物。",
-      "description_ru": "Пуховик с капюшоном из водоотталкивающей ткани на белом утином пуху, с серой стёганой вставкой. До 7 кг.",
       "specs": [
         {
           "k": "Model",
@@ -948,7 +885,7 @@
         },
         {
           "k": "Pet",
-          "v": "suitable for ≤7KG pet"
+          "v": "pets up to 7 kg"
         }
       ],
       "moq": "",
@@ -964,13 +901,10 @@
       "cat": "rehab",
       "name_en": "Dog Leg Brace (Front)",
       "name_zh": "犬用前腿护具",
-      "name_ru": "Бандаж на передние лапы собаки",
       "short_en": "Front-leg brace with metal support bars, three sizes.",
       "short_zh": "犬前腿护具，内含金属支撑条，三种尺码。",
-      "short_ru": "Бандаж на передние лапы с металлическими вставками, три размера.",
       "description_en": "A front-leg rehabilitation brace made from SBR with metal support bars, for post-operative walking support and joint stability. Sizes S, M and L cover pets from 3 to 30 kg.",
       "description_zh": "SBR 材质前腿康复护具，内置金属支撑条，用于术后行走辅助与关节稳定；S/M/L 覆盖 3–30kg 宠物。",
-      "description_ru": "Реабилитационный бандаж на передние лапы из SBR с металлическими вставками. Размеры S–L для питомцев 3–30 кг.",
       "specs": [
         {
           "k": "Model",
@@ -990,15 +924,15 @@
         },
         {
           "k": "S",
-          "v": "3KG-7KG pet"
+          "v": "3–7 kg"
         },
         {
           "k": "M",
-          "v": "7KG-15KG pet"
+          "v": "7–15 kg"
         },
         {
           "k": "L",
-          "v": "15KG-30KG pet"
+          "v": "15–30 kg"
         }
       ],
       "moq": "",
@@ -1014,13 +948,10 @@
       "cat": "rehab",
       "name_en": "Dog Anti-Lick Sleeve",
       "name_zh": "犬用防舔护袖",
-      "name_ru": "Защитный рукав от вылизывания",
       "short_en": "Post-operative anti-lick leg sleeve with metal support.",
       "short_zh": "术后防舔护腿袖，内含金属支撑条。",
-      "short_ru": "Послеоперационный защитный рукав с металлической вставкой.",
       "description_en": "An anti-lick sleeve made from SBR with metal support bars, designed to protect a healing leg after surgery while allowing the dog to walk. Three sizes for pets from 8 to 32 kg.",
       "description_zh": "SBR 材质防舔护袖，内置金属支撑条，保护术后患肢同时不妨碍行走；三种尺码覆盖 8–32kg。",
-      "description_ru": "Защитный рукав из SBR с металлическими вставками для послеоперационной защиты лапы. Три размера, 8–32 кг.",
       "specs": [
         {
           "k": "Model",
@@ -1040,15 +971,15 @@
         },
         {
           "k": "S",
-          "v": "8KG-14KG pet"
+          "v": "8–14 kg"
         },
         {
           "k": "M",
-          "v": "14KG-22KG pet"
+          "v": "14–22 kg"
         },
         {
           "k": "L",
-          "v": "23KG-32KG pet"
+          "v": "23–32 kg"
         }
       ],
       "moq": "",
@@ -1064,13 +995,10 @@
       "cat": "rehab",
       "name_en": "Dog Leg Brace",
       "name_zh": "犬用后腿护具",
-      "name_ru": "Бандаж на задние лапы собаки",
       "short_en": "Hind-leg knee brace with a metal support bar.",
       "short_zh": "犬后腿膝部护具，内含金属支撑条。",
-      "short_ru": "Бандаж на заднюю лапу с металлической вставкой.",
       "description_en": "A hind-leg knee brace made from SBR with a metal support bar, giving walking assistance and knee joint stability during recovery. Sizes for pets from 8 to 32 kg.",
       "description_zh": "SBR 材质后腿膝部护具，内置金属支撑条，为康复期提供行走辅助与膝关节稳定；适用 8–32kg。",
-      "description_ru": "Бандаж на коленный сустав из SBR с металлической вставкой для поддержки при ходьбе. Размеры для 8–32 кг.",
       "specs": [
         {
           "k": "Model",
@@ -1090,15 +1018,15 @@
         },
         {
           "k": "S",
-          "v": "8KG-14KG pet"
+          "v": "8–14 kg"
         },
         {
           "k": "M",
-          "v": "14KG-22KG pet"
+          "v": "14–22 kg"
         },
         {
           "k": "L",
-          "v": "23KG-32KG pet"
+          "v": "23–32 kg"
         }
       ],
       "moq": "",
@@ -1114,13 +1042,10 @@
       "cat": "rehab",
       "name_en": "Blind Dog Halo Harness",
       "name_zh": "盲犬光环胸背带",
-      "name_ru": "Гало-шлейка для слепой собаки",
       "short_en": "Lightweight halo harness that protects blind dogs from bumps.",
       "short_zh": "轻量光环胸背带，保护盲犬避免碰撞。",
-      "short_ru": "Лёгкая гало-шлейка, защищающая слепую собаку от ударов.",
-      "description_en": "A blind-dog halo harness made from nylon with an aluminium alloy ring. The hoop meets obstacles first so the dog can move around confidently without bumping its head.",
+      "description_en": "A blind-dog halo harness made from nylon with an aluminum alloy ring. The hoop meets obstacles first so the dog can move around confidently without bumping its head.",
       "description_zh": "尼龙+铝合金环盲犬光环胸背带，前伸光环先接触障碍物，让视障犬安心行走、避免撞头。",
-      "description_ru": "Гало-шлейка из нейлона с кольцом из алюминиевого сплава: обруч первым касается препятствий и защищает собаку.",
       "specs": [
         {
           "k": "Model",
@@ -1136,19 +1061,19 @@
         },
         {
           "k": "Material",
-          "v": "Nylon+Alu Alloy"
+          "v": "Nylon+Alu Aluminum"
         },
         {
           "k": "S",
-          "v": "2KG-7KG pet"
+          "v": "2–7 kg"
         },
         {
           "k": "M",
-          "v": "7KG-17KG pet"
+          "v": "7–17 kg"
         },
         {
           "k": "L",
-          "v": "18KG-27KG pet"
+          "v": "18–27 kg"
         }
       ],
       "moq": "",
@@ -1166,7 +1091,7 @@
       "name_zh": "PVC防水防滑垫",
       "short_en": "Waterproof PVC floor mat in two large sizes, 4 mm thick.",
       "short_zh": "PVC防水地垫，两种大尺寸可选，厚4mm。",
-      "description_en": "A waterproof PVC anti-slip mat for floors and entryways. Supplied in 100×120 cm and 180×240 cm, both 4 mm thick, to protect flooring and give pets secure footing.",
+      "description_en": "A waterproof PVC anti-slip mat for floors and entryways. Supplied in 100 × 120 cm and 180 × 240 cm, both 4 mm thick, to protect flooring and give pets secure footing.",
       "description_zh": "PVC防水防滑地垫，适合门口及室内地面。提供100×120cm与180×240cm两种尺寸，厚度均为4mm，保护地板并为宠物提供稳固抓地力。",
       "specs": [
         {
@@ -1179,7 +1104,7 @@
         },
         {
           "k": "Size",
-          "v": "100×120 cm / 180×240 cm"
+          "v": "100 × 120 cm / 180 × 240 cm"
         },
         {
           "k": "Thickness",
@@ -1205,7 +1130,7 @@
       "name_zh": "宠物防滑垫",
       "short_en": "Polyester + TPE anti-slip mat, 6 mm thick, custom sizes.",
       "short_zh": "涤纶+TPE防滑垫，厚6mm，尺寸可定制。",
-      "description_en": "A soft anti-slip mat made from polyester and TPE, 6 mm thick. Available in grey/dark grey and beige brown/blue, in 100×100 cm and 60×100 cm. Sizes can be customized, including rolls.",
+      "description_en": "A soft anti-slip mat made from polyester and TPE, 6 mm thick. Available in gray/dark gray and beige brown/blue, in 100 × 100 cm and 60 × 100 cm. Sizes can be customized, including rolls.",
       "description_zh": "涤纶+TPE材质防滑垫，厚6mm。灰/深灰、米棕/蓝配色，规格100×100cm与60×100cm；尺寸可定制，也可按卷供货。",
       "specs": [
         {
@@ -1222,7 +1147,7 @@
         },
         {
           "k": "Size",
-          "v": "100×100 cm / 60×100 cm"
+          "v": "100 × 100 cm / 60 × 100 cm"
         },
         {
           "k": "Thickness",
@@ -1246,9 +1171,9 @@
       "cat": "beds",
       "name_en": "Anti-slip Mat",
       "name_zh": "宠物防滑垫",
-      "short_en": "Slimmer 4.5 mm polyester + TPE mat in two sizes and colours.",
+      "short_en": "Slimmer 4.5 mm polyester + TPE mat in two sizes and colors.",
       "short_zh": "涤纶+TPE薄款防滑垫，厚4.5mm，两色两尺寸。",
-      "description_en": "A 4.5 mm anti-slip mat in polyester and TPE, offered in grey and light brown with 80×120 cm and 60×100 cm sizes. Custom sizes and roll formats are available on request.",
+      "description_en": "A 4.5 mm anti-slip mat in polyester and TPE, offered in gray and light brown with 80 × 120 cm and 60 × 100 cm sizes. Custom sizes and roll formats are available on request.",
       "description_zh": "涤纶+TPE防滑垫，厚4.5mm。灰色与浅棕色，规格80×120cm与60×100cm；支持尺寸定制及按卷供货。",
       "specs": [
         {
@@ -1265,7 +1190,7 @@
         },
         {
           "k": "Size",
-          "v": "80×120 cm / 60×100 cm"
+          "v": "80 × 120 cm / 60 × 100 cm"
         },
         {
           "k": "Thickness",
@@ -1287,11 +1212,11 @@
       "id": "pth-1305",
       "sku": "PTH-1305",
       "cat": "beds",
-      "name_en": "Activated Bamboo Charcoal Dog Pee Pads",
-      "name_zh": "竹炭活性炭宠物尿垫",
+      "name_en": "Bamboo Charcoal Training Pads for Dogs",
+      "name_zh": "竹炭吸水训练尿垫",
       "short_en": "Six-layer absorbent training pads with bamboo charcoal, 100 per pack.",
       "short_zh": "六层竹炭吸收尿垫，每包100片。",
-      "description_en": "Six-layer disposable pee pads combining non-woven fabric, bamboo charcoal absorbent paper, polymer absorbent, fluff pulp, virgin wood pulp and PE backing. Bamboo charcoal helps control odour. Available in 45×60 cm and 60×90 cm, 100 pieces per pack.",
+      "description_en": "Six-layer absorbent training pads combining non-woven fabric, bamboo charcoal absorbent paper, polymer absorbent, fluff pulp, virgin wood pulp and PE backing. Bamboo charcoal helps control odor. Available in 45 × 60 cm and 60 × 90 cm, 100 pieces per pack.",
       "description_zh": "六层一次性尿垫，由无纺布、竹炭吸收纸、高分子吸收体、绒毛浆、原生木浆及PE底膜构成，竹炭有助于除味。规格45×60cm与60×90cm，每包100片。",
       "specs": [
         {
@@ -1308,7 +1233,7 @@
         },
         {
           "k": "Size",
-          "v": "45×60 cm / 60×90 cm"
+          "v": "45 × 60 cm / 60 × 90 cm"
         },
         {
           "k": "Quantity",
@@ -1487,11 +1412,11 @@
       "id": "pth-1610",
       "sku": "PTH-1610",
       "cat": "rehab",
-      "name_en": "Dog Lift Harness",
+      "name_en": "Neoprene Dog Lift Harness",
       "name_zh": "狗狗辅助起身背带",
-      "short_en": "Diving-material lift harness with neck, chest and belly support.",
+      "short_en": "Neoprene lift harness with neck, chest and belly support.",
       "short_zh": "潜水料辅助背带，支撑颈部、胸部与腹部。",
-      "description_en": "A full-support lift harness made from diving material, designed to help senior, post-operative or weak dogs stand and walk. Four sizes give neck, chest and abdominal measurements from 32.5 cm up to 98 cm.",
+      "description_en": "A full-support lift harness made from neoprene, designed to help senior, post-operative or weak dogs stand and walk. Four sizes give neck, chest and abdominal measurements from 32.5 cm up to 98 cm.",
       "description_zh": "潜水料全身辅助背带，帮助年长、术后或体弱犬只站立与行走。四种尺码，颈围、胸围与腹围覆盖32.5–98cm。",
       "specs": [
         {
@@ -1504,7 +1429,7 @@
         },
         {
           "k": "Material",
-          "v": "Diving material"
+          "v": "Neoprene"
         },
         {
           "k": "Size",
@@ -1646,7 +1571,7 @@
       "cat": "rehab",
       "name_en": "Female Dog Diaper",
       "name_zh": "母犬生理裤",
-      "short_en": "Reusable female dog diaper in five sizes and three colours.",
+      "short_en": "Reusable female dog diaper in five sizes and three colors.",
       "short_zh": "可重复使用的母犬生理裤，五色三色可选。",
       "description_en": "A washable diaper for female dogs in heat, with incontinence or during recovery. Made of cotton and dacron, five sizes fit abdominal circumferences from 30 cm to 100 cm.",
       "description_zh": "可反复清洗的母犬生理裤，适用于发情期、失禁或术后护理。棉+涤纶材质，五种尺码适用腹围30–100cm。",

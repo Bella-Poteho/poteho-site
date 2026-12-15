@@ -3,7 +3,7 @@
    Data-driven: products & site info are loaded from /data/*.json
    so they can be edited via the CMS at /admin (Decap CMS).
    Multilingual: UI strings from js/i18n.js; product fields use
-   flat keys name_en / name_zh / name_ru / name_es (etc).
+   flat keys name_en / name_zh.
    ========================================================= */
 
 /* ---------- Config ----------
@@ -93,7 +93,7 @@ function injectSiteInfo() {
 }
 
 /* ---------- Product helpers (language-aware) ----------
-   The product data uses flat keys name_en / name_ru / name_zh (etc).
+   The product data uses flat keys name_en / name_zh.
    Return the field for the CURRENT language, falling back to English. */
 function pName(p) { const l = i18nGetLang(); return (p["name_" + l] || p.name_en || p.name || ""); }
 function pShort(p) { const l = i18nGetLang(); return (p["short_" + l] || p.short_en || p.short || ""); }

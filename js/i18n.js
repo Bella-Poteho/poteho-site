@@ -16,7 +16,7 @@ const I18N = {
     "nav.home": "Home", "nav.products": "Products", "nav.blog": "Blog",
     "nav.about": "About", "nav.contact": "Contact", "nav.quote": "Get a Quote",
 
-    "footer.desc": "Poteho specialises in pet rehabilitation gear — blind-dog halos, drop-foot braces, lift harnesses and recovery wear — alongside carriers, beds & mats, fences & leashes and apparel. Wholesale worldwide with low MOQ, custom branding and reliable shipping.",
+    "footer.desc": "Poteho specializes in pet rehabilitation gear — blind-dog halos, drop-foot braces, lift harnesses and recovery wear — alongside carriers, beds & mats, fences & leashes and apparel. Wholesale worldwide with low MOQ, custom branding and reliable shipping.",
     "footer.products": "Products", "footer.company": "Company", "footer.connect": "Contact",
     "footer.aboutus": "About us", "footer.blog": "Blog", "footer.contact": "Contact",
     "footer.getquote": "Get a quote", "footer.cookie": "Cookie Policy",
@@ -119,116 +119,6 @@ const I18N = {
     "bl.eyebrow": "Journal", "bl.h2": "Stories and guides about life with pets",
     "bl.p": "Notes on cats, dogs, and the everyday life we share with them.",
     "bl.readmore": "Read article →", "bl.back": "← Back to all articles"
-  },
-
-  /* ---------------- Español ---------------- */
-  es: {
-    "nav.home": "Inicio", "nav.products": "Productos", "nav.blog": "Blog",
-    "nav.about": "Nosotros", "nav.contact": "Contacto", "nav.quote": "Pedir cotización",
-
-    "footer.desc": "Transportines y artículos premium para mascotas, al por mayor para minoristas y marcas de todo el mundo. Pedido mínimo bajo, marca personalizada y envío fiable.",
-    "footer.products": "Productos", "footer.company": "Empresa", "footer.connect": "Contacto",
-    "footer.aboutus": "Sobre nosotros", "footer.blog": "Blog", "footer.contact": "Contacto",
-    "footer.getquote": "Pedir cotización", "footer.cookie": "Política de cookies",
-    "footer.email": "Correo", "footer.whatsapp": "WhatsApp / WeChat",
-    "footer.rights": "Poteho. Todos los derechos reservados.",
-    "footer.slogan": "Poteho — el mejor amigo de tu mascota",
-
-    "cat.all": "Todos", "cat.carriers": "Transportines", "cat.beds": "Camas y mantas",
-    "cat.fences": "Vallas y correas", "cat.apparel": "Ropa", "cat.rehab": "Rehabilitación", "opt.custom": "Proyecto personalizado",
-    "cat.carriers.sub": "Viaja cómodo →", "cat.beds.sub": "Descansa a gusto →",
-    "cat.fences.sub": "Paseos seguros →", "cat.apparel.sub": "Vestido para cualquier clima →",
-    "cat.rehab.sub": "Cuidado y recuperación →",
-    "cat.viewall": "Ver todos los productos →", "cat.soon": "Próximamente",
-
-    "form.name": "Nombre *", "form.company": "Empresa", "form.email": "Correo *",
-    "form.interest": "Producto de interés *", "form.select": "Selecciona una categoría…",
-    "form.qty": "Cantidad estimada", "form.qtyPh": "p. ej. 1 000 unidades",
-    "form.message": "Mensaje", "form.msgPh": "Mercado objetivo, personalización, plazos...",
-    "form.send": "Enviar consulta",
-    "form.note": "Tu consulta llega directamente a nuestro equipo. Responderemos en un día laborable.",
-    "form.success": "¡Gracias! Tu consulta ha sido enviada. Responderemos en un día laborable.",
-    "form.required": "Los campos marcados con * son obligatorios.", "form.wholesale": "Consulta mayorista",
-
-    "lead.title": "Cotización rápida de este artículo",
-    "lead.sub": "Deja tus datos y te responderemos en un día laborable.",
-    "lead.qty": "Cantidad / MOQ", "lead.qtyPh": "p. ej. 500 unidades",
-    "lead.msgPh": "Mercado objetivo, personalización...",
-    "lead.success": "¡Gracias! Hemos recibido tu solicitud.",
-    "lead.privacy": "Nunca compartimos tu información.",
-
-    "prod.eyebrow": "Catálogo", "prod.h2": "Catálogo de artículos para mascotas",
-    "prod.p": "37 productos en cinco categorías del catálogo Poteho: transportines, camas y alfombrillas, vallas y correas, ropa y rehabilitación.",
-    "prod.ctaH2": "¿No encuentras lo que buscas?",
-    "prod.ctaP": "Envíanos tu especificación o idea — desarrollamos nuevos productos cada semana.",
-    "prod.ctaBtn": "Iniciar un proyecto personalizado",
-    "card.quote": "Pedir cotización",
-
-    "cpage.eyebrow": "Categoría", "cpage.count": "productos en esta categoría",
-    "cpage.empty": "Todavía no hay productos en esta categoría — pronto añadiremos más.",
-
-    "det.from": "Desde {p} / ud.", "det.moq": "MOQ", "det.quote": "Pedir precio mayorista",
-    "bc.home": "Inicio", "bc.products": "Productos",
-
-    "spec.Material": "Material", "spec.Sizes": "Tamaños", "spec.Size": "Tamaño",
-    "spec.Cover": "Funda", "spec.Care": "Cuidado", "spec.Custom": "Personalización",
-    "spec.Lead time": "Plazo de producción", "spec.Hardware": "Herrajes", "spec.Capacity": "Capacidad",
-    "spec.Filter": "Filtro", "spec.Set": "Set", "spec.Length": "Longitud",
-    "spec.Wheels": "Ruedas", "spec.Load": "Carga máxima", "spec.Fabric": "Tejido",
-    "spec.Feature": "Característica",
-
-    "hero.eyebrow": "Artículos para mascotas · Proveedor mayorista",
-    "hero.h1": "Productos premium para mascotas, pensados para hogares felices",
-    "hero.p": "Desde transportines hasta artículos de diario, Poteho ayuda a minoristas y marcas a comprar productos fiables con MOQ bajos, marca personalizada y envío mundial.",
-    "hero.browse": "Ver productos", "hero.quote": "Pedir precio mayorista",
-    "hero.stat1": "fundación", "hero.stat2": "años de experiencia exportando", "hero.stat3": "países de exportación",
-
-    "why.eyebrow": "Por qué Poteho", "why.h2": "Un socio de abastecimiento, no solo un proveedor",
-    "why.p": "Elegir un proveedor es cuestión de confianza. Fabricamos artículos para mascotas desde 2020, enviamos a más de 30 países y revisamos cada producto pieza por pieza. Pide una muestra o un contenedor completo: tendrás calidad en la que confiar y un servicio cercano y fiable.",
-    "feat1t": "Control de calidad", "feat1p": "Cada producto se revisa pieza por pieza con nuestro propio equipo de calidad antes de salir de fábrica.",
-    "feat2t": "Marca personalizada", "feat2p": "Colores, empaques y logotipo personalizados. Tú traes la marca, nosotros creamos el producto.",
-    "feat3t": "Envío mundial", "feat3p": "Flexible por aire o mar, con documentación completa para un despacho aduanero sin problemas.",
-    "feat4t": "Soporte real", "feat4p": "Un ejecutivo dedicado responde en un día laborable, desde la cotización hasta la entrega.",
-
-    "shop.eyebrow": "Compra por categoría", "shop.h2": "Todo lo que las mascotas de tus clientes necesitan",
-    "best.eyebrow": "Más vendidos", "best.h2": "Productos destacados",
-    "best.p": "Los artículos más solicitados por minoristas de todo el mundo.",
-    "best.all": "Ver todos los productos",
-    "blogsec.eyebrow": "Del blog", "blogsec.h2": "Historias de la vida con mascotas",
-
-    "homecta.h2": "¿Listo para surtirte con productos premium?",
-    "homecta.p": "Cuéntanos qué necesitas y recibe una cotización mayorista a medida en un día laborable.",
-    "homecta.btn1": "Cotización gratis", "homecta.btn2": "Explorar catálogo",
-
-    "cookie.msg": "Usamos cookies para mejorar tu experiencia y analizar el tráfico. Consulta nuestra",
-    "cookie.policy": "Política de cookies",
-    "cookie.accept": "Aceptar", "cookie.decline": "Rechazar",
-
-    "ab.eyebrow": "Nuestra historia", "ab.h1": "Creada por gente que de verdad quiere a las mascotas",
-    "ab.p1": "Poteho se fundó en 2020 con una idea sencilla: los productos para mascotas deben ser seguros, duraderos y bonitos. En pocos años nos hemos convertido en un socio de confianza para marcas y minoristas de todo el mundo.",
-    "ab.p2": "Seguimos siendo exigentes con los materiales y tratamos cada pedido — de 100 o de 100 000 unidades — como si importara. Porque importa.",
-    "ab.work": "Trabaja con nosotros",
-    "abw.eyebrow": "Qué hacemos", "abw.h2": "Del concepto al contenedor",
-    "abf1t": "Desarrollo de producto", "abf1p": "Comparte un boceto o una idea; nuestro equipo se encarga de estructura, materiales y muestras.",
-    "abf2t": "Marca y empaque", "abf2p": "Logotipo, colgantes, cajas y códigos de barras — tu marca, lista para la estantería.",
-    "abf3t": "Fabricación", "abf3p": "Fabricación fiable con control de calidad propio en cada etapa.",
-    "abf4t": "Logística", "abf4p": "Aéreo o marítimo, DDP o FOB, con papeleo resuelto para un despacho fluido.",
-    "abn.eyebrow": "En cifras", "abn.h2": "Un historial en el que apoyarse",
-    "num.founded": "Fundación", "num.brands": "años de experiencia exportando",
-    "num.countries": "Países de exportación", "num.ontime": "Entregas a tiempo",
-    "abcta.h2": "Creemos tu próxima línea de productos",
-    "abcta.p": "Cuéntanos qué planeas — te mostraremos cómo lograrlo.",
-    "abcta.btn": "Contactarnos",
-
-    "ct.eyebrow": "Pedir cotización", "ct.h2": "Cuéntanos qué necesitas",
-    "ct.p": "Rellena el formulario y te enviaremos una cotización a medida en un día laborable.",
-    "ct.reach": "Contacta directamente", "ct.email": "Correo", "ct.wa": "WhatsApp / WeChat",
-    "ct.address": "Dirección", "ct.response": "Tiempo de respuesta", "ct.within24": "En 24 horas",
-    "ct.prefer": "¿Prefieres el correo? Envíanos el producto de interés, cantidad objetivo y mercado — nosotros nos encargamos del resto.",
-
-    "bl.eyebrow": "Revista", "bl.h2": "Historias y guías sobre la vida con mascotas",
-    "bl.p": "Notas sobre gatos, perros y el día a día que compartimos con ellos.",
-    "bl.readmore": "Leer artículo →", "bl.back": "← Volver a todos los artículos"
   },
 
   /* ---------------- 中文 ---------------- */
@@ -357,7 +247,7 @@ const FAQ = {
     "faq.h2.wholesale": "Wholesale & ordering FAQ",
 
     "faq.home1.q": "What does Poteho make?",
-    "faq.home1.a": "Poteho designs and manufactures premium pet supplies — carriers, beds, apparel, leashes, feeding gear and more — for retailers and brands worldwide.",
+    "faq.home1.a": "Poteho designs and manufactures premium pet supplies — rehabilitation gear (blind-dog halos, drop-foot braces, lift harnesses and recovery wear), carriers, beds, apparel, leashes and more — for retailers and brands worldwide.",
     "faq.home2.q": "What is your minimum order quantity (MOQ)?",
     "faq.home2.a": "MOQs are flexible and set per product, typically from 200 to 500 units for most items. Tell us your target volume and we will confirm the exact MOQ for the products you need.",
     "faq.home3.q": "Do you offer custom branding and private label (OEM/ODM)?",
@@ -432,48 +322,6 @@ const FAQ = {
     "faq.wholesale5.a": "常用 T/T（电汇），可根据订单协商定金＋见单尾款等付款方式。",
     "faq.wholesale6.q": "能否提供产品认证与检测？",
     "faq.wholesale6.a": "可以。我们可提供材料与安全说明，并安排第三方检测（如 SGS）以满足目标市场要求。"
-  },
-
-  es: {
-    "faq.eyebrow": "FAQ",
-    "faq.h2.home": "Preguntas frecuentes",
-    "faq.h2.about": "Más sobre Poteho",
-    "faq.h2.wholesale": "Preguntas de mayoreo y pedidos",
-
-    "faq.home1.q": "¿Qué fabrica Poteho?",
-    "faq.home1.a": "Poteho diseña y fabrica artículos premium para mascotas — transportines, camas, ropa, correas, utensilios de alimentación y más — para minoristas y marcas de todo el mundo.",
-    "faq.home2.q": "¿Cuál es su pedido mínimo (MOQ)?",
-    "faq.home2.a": "El MOQ es flexible y se fija por producto, normalmente de 200 a 500 unidades. Díganos su volumen objetivo y le confirmaremos el MOQ exacto.",
-    "faq.home3.q": "¿Ofrecen marca personalizada y marca privada (OEM/ODM)?",
-    "faq.home3.a": "Sí. Ofrecemos marca personalizada completa — logotipo, colores, embalaje y etiquetas — y desarrollo OEM/ODM, desde un boceto hasta un producto listo para la venta.",
-    "faq.home4.q": "¿A qué países envían?",
-    "faq.home4.a": "Enviamos a más de 30 países de Norteamérica, Europa, Oriente Medio, Oceanía y Asia, por aire o mar, con toda la documentación de exportación.",
-    "faq.home5.q": "¿Puedo pedir muestras antes del pedido grande?",
-    "faq.home5.a": "Por supuesto. Recomendamos pedir muestras primero para comprobar calidad, materiales y marca antes del pedido grande.",
-
-    "faq.about1.q": "¿Cuándo se fundó Poteho?",
-    "faq.about1.a": "Poteho se fundó en 2020 y desde entonces sirve a minoristas y marcas de más de 30 países.",
-    "faq.about2.q": "¿Son fabricantes o una empresa comercial?",
-    "faq.about2.a": "Somos fabricantes de artículos para mascotas con producción propia y un equipo de control de calidad interno que revisa cada producto pieza por pieza antes del envío.",
-    "faq.about3.q": "¿Qué control de calidad tienen?",
-    "faq.about3.a": "Cada producto pasa una inspección pieza por pieza de nuestro equipo de calidad, y bajo pedido gestionamos inspecciones de terceros y certificaciones.",
-    "faq.about4.q": "¿Dónde está Poteho?",
-    "faq.about4.a": "Nuestro equipo está en Pekín, China, y enviamos a todo el mundo por los principales puertos marítimos y aéreos.",
-    "faq.about5.q": "¿Pueden desarrollar un producto para mi marca?",
-    "faq.about5.a": "Sí. A partir de un boceto o una idea, nuestro equipo se encarga de la estructura, materiales, muestras y embalaje: de la concepción al contenedor.",
-
-    "faq.wholesale1.q": "¿Cómo solicito una cotización de mayoreo?",
-    "faq.wholesale1.a": "Use el formulario de contacto o escriba a info@poteho.com con los productos, cantidades y mercado; le respondemos con una cotización en un día laborable.",
-    "faq.wholesale2.q": "¿Apoyan OEM, ODM y marca privada?",
-    "faq.wholesale2.a": "Sí: logotipo, colores, materiales, embalaje y etiquetas se personalizan, y desarrollamos productos desde su idea (ODM) o especificación (OEM).",
-    "faq.wholesale3.q": "¿Cuáles son sus plazos habituales?",
-    "faq.wholesale3.a": "Las muestras suelen tardar 7–14 días y la producción en serie unos 25–40 días según el pedido. Confirmamos plazos exactos en cada cotización.",
-    "faq.wholesale4.q": "¿Qué términos de envío e Incoterms ofrecen?",
-    "faq.wholesale4.a": "Enviamos por aire o mar y admitimos Incoterms EXW, FOB, CIF y DDP, con toda la documentación para la aduana.",
-    "faq.wholesale5.q": "¿Qué métodos de pago aceptan?",
-    "faq.wholesale5.a": "Solemos trabajar con T/T (transferencia bancaria) y podemos acordar condiciones como depósito más saldo contra documentos.",
-    "faq.wholesale6.q": "¿Ofrecen certificados y pruebas de producto?",
-    "faq.wholesale6.a": "Sí. Podemos entregar documentación de materiales y seguridad y gestionar pruebas de terceros (como SGS) según su mercado."
   }
 };
 
@@ -489,7 +337,7 @@ function i18nSetLang(lang) {
   if (typeof window.PT_setLang === "function") window.PT_setLang(lang);
   else localStorage.setItem("poteho-lang", lang);
 }
-/* Suffix for product detail URLs: EN has no suffix, RU/ZH use .ru / .zh */
+/* Suffix for product detail URLs: EN has no suffix, ZH uses .zh */
 function langUrlSuffix() {
   const l = i18nGetLang();
   return l === "en" ? "" : "." + l;
@@ -502,7 +350,7 @@ function t(key) {
       || (FAQ.en && FAQ.en[key])
       || key;
 }
-/* Translate a data field that may be {en,zh,ru,es} or a plain string */
+/* Translate a data field that may be {en,zh} or a plain string */
 function tf(field) {
   if (field && typeof field === "object") {
     const lang = i18nGetLang();
