@@ -44,7 +44,7 @@
       "images": [
         "assets/products/pth-1101.jpg"
       ],
-      "featured": true
+      "featured": false
     },
     {
       "id": "pth-1102",
@@ -466,7 +466,7 @@
       "images": [
         "assets/products/pth-1110.jpg"
       ],
-      "featured": false
+      "featured": true
     },
     {
       "id": "pth-1111",
@@ -596,7 +596,7 @@
       "images": [
         "assets/products/pth-1201.jpg"
       ],
-      "featured": true
+      "featured": false
     },
     {
       "id": "pth-1202",
@@ -876,7 +876,7 @@
       "images": [
         "assets/products/pth-1501.jpg"
       ],
-      "featured": false
+      "featured": true
     },
     {
       "id": "pth-1502",
@@ -914,7 +914,7 @@
       "images": [
         "assets/products/pth-1502.jpg"
       ],
-      "featured": true
+      "featured": false
     },
     {
       "id": "pth-1503",
@@ -1006,7 +1006,7 @@
       "images": [
         "assets/products/pth-1601.jpg"
       ],
-      "featured": true
+      "featured": false
     },
     {
       "id": "pth-1602",
@@ -1156,7 +1156,7 @@
       "images": [
         "assets/products/pth-1604.jpg"
       ],
-      "featured": false
+      "featured": true
     },
     {
       "id": "pth-1302",
@@ -1238,7 +1238,7 @@
       "images": [
         "assets/products/pth-1303.jpg"
       ],
-      "featured": false
+      "featured": true
     },
     {
       "id": "pth-1304",
@@ -1426,7 +1426,7 @@
       "images": [
         "assets/products/pth-1607.jpg"
       ],
-      "featured": false
+      "featured": true
     },
     {
       "id": "pth-1608",
@@ -1532,7 +1532,7 @@
       "images": [
         "assets/products/pth-1610.jpg"
       ],
-      "featured": false
+      "featured": true
     },
     {
       "id": "pth-1611",

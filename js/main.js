@@ -128,9 +128,20 @@ function cardHTML(p) {
     </div>`;
 }
 
+/* Homepage featured products — shown in the order below (user-defined). */
+const FEATURED_ORDER = [
+  "pth-1604", "pth-1607", "pth-1610", "pth-1106",
+  "pth-1303", "pth-1501", "pth-1401", "pth-1110"
+];
 function renderFeatured() {
   const el = document.getElementById("featuredProducts");
-  if (el) el.innerHTML = PRODUCTS.filter(p => p.featured).map(cardHTML).join("");
+  if (!el) return;
+  const list = PRODUCTS.filter(p => p.featured);
+  list.sort((a, b) => {
+    const ia = FEATURED_ORDER.indexOf(a.id), ib = FEATURED_ORDER.indexOf(b.id);
+    return (ia < 0 ? 999 : ia) - (ib < 0 ? 999 : ib);
+  });
+  el.innerHTML = list.map(cardHTML).join("");
 }
 
 /* ---------- Homepage category showcase (3 products per category) ---------- */
