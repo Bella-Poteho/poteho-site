@@ -453,7 +453,7 @@ function blogLangSwitch(slug) {
 
 function renderBlog(post) {
   const title = post.title;
-  const metaDesc = trunc(post.excerpt, 160);
+  const metaDesc = String(post.excerpt || "").trim();
   const img = assetPath(post.image || postsData.thumb || "assets/blog-thumb.svg");
   const imgAbs = SITE + img;
   const dateStr = new Date(post.date + "T00:00:00").toLocaleDateString("en-US", {
