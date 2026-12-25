@@ -249,7 +249,14 @@ function footer(lang) {
         <a href="/blog.html" data-i18n="footer.blog">${esc(t(lang, "footer.blog"))}</a>
         <a href="/contact.html" data-i18n="footer.contact">${esc(t(lang, "footer.contact"))}</a>
         <a href="/contact.html" data-i18n="footer.getquote">${esc(t(lang, "footer.getquote"))}</a>
+      </div>
+      <div><h4 data-i18n="footer.policies">${esc(t(lang, "footer.policies"))}</h4>
         <a href="/cookie.html" data-i18n="footer.cookie">${esc(t(lang, "footer.cookie"))}</a>
+        <a href="/privacy.html" data-i18n="footer.privacy">${esc(t(lang, "footer.privacy"))}</a>
+        <a href="/shipping.html" data-i18n="footer.shipping">${esc(t(lang, "footer.shipping"))}</a>
+        <a href="/returns.html" data-i18n="footer.returns">${esc(t(lang, "footer.returns"))}</a>
+        <a href="/terms.html" data-i18n="footer.terms">${esc(t(lang, "footer.terms"))}</a>
+        <a href="/size-guide.html" data-i18n="footer.sizeguide">${esc(t(lang, "footer.sizeguide"))}</a>
       </div>
       <div><h4 data-i18n="footer.connect">${esc(t(lang, "footer.connect"))}</h4>
         <a href="mailto:${esc(site.email)}">${esc(site.email)}</a>
@@ -581,7 +588,7 @@ function PAGE(lang, active, headInner, mainInner, langSwitchHtml, jsonldArr) {
 ${headInner}
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
   <link rel="stylesheet" href="/css/style.css" />
 ${jsonld}
 ${GA4}
@@ -594,9 +601,9 @@ ${mainInner}
     </div>
   </main>
 ${footer(lang)}
-  <script src="/js/i18n.js?v=20261116"></script>
-  <script src="/js/static-chrome.js?v=20261116"></script>
-  <script src="/js/tawk.js?v=20261130"></script>
+  <script src="/js/i18n.js?v=20261225"></script>
+  <script src="/js/static-chrome.js?v=20261225"></script>
+  <script src="/js/tawk.js?v=20261225"></script>
 </body>
 </html>
 `;
@@ -651,7 +658,12 @@ const core = [
   ["/about.html", 0.7],
   ["/contact.html", 0.7],
   ["/delivery-guide.html", 0.6],
-  ["/cookie.html", 0.4]
+  ["/size-guide.html", 0.6],
+  ["/shipping.html", 0.5],
+  ["/cookie.html", 0.4],
+  ["/privacy.html", 0.4],
+  ["/returns.html", 0.4],
+  ["/terms.html", 0.4]
 ];
 
 let urls = "";

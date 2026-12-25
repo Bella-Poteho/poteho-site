@@ -9,3 +9,14 @@
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()
   Content-Security-Policy-Report-Only: default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://identity.netlify.com https://unpkg.com https://embed.tawk.to; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https:; frame-src 'self' https://embed.tawk.to https://tawk.to; child-src 'self' https://embed.tawk.to; object-src 'none'; base-uri 'self'; form-action 'self'
+
+# Mobile performance: cache static assets on the device instead of
+# revalidating every image/CSS/JS on each visit. 7-day freshness keeps
+# updated product photos from being stuck in old browsers for a year,
+# while stale-while-revalidate refreshes in the background.
+/assets/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=2592000
+/css/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=2592000
+/js/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=2592000

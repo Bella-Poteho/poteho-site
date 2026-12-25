@@ -262,7 +262,7 @@ ul { list-style: none; }
 
 /* ---------- Footer ---------- */
 .site-footer { background: #221f29; color: #cfc9d6; padding: 56px 0 28px; }
-.footer-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr; gap: 30px; }
+.footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1.15fr 1fr; gap: 24px; }
 .site-footer h4 { color: #fff; font-size: 1rem; margin-bottom: 16px; }
 .site-footer a { color: #cfc9d6; display: block; padding: 5px 0; }
 .site-footer a:hover { color: var(--coral); }
