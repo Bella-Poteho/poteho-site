@@ -1566,8 +1566,8 @@
       "featured": false
     },
     {
-      "id": "pth-s41",
-      "sku": "PTH-S41",
+      "id": "pth-1306",
+      "sku": "PTH-1306",
       "cat": "rehab",
       "name_en": "Female Dog Diaper",
       "name_zh": "母犬生理裤",
@@ -1578,7 +1578,7 @@
       "specs": [
         {
           "k": "Model",
-          "v": "PTH-S41"
+          "v": "PTH-1306"
         },
         {
           "k": "Color",
@@ -1614,15 +1614,15 @@
         }
       ],
       "moq": "",
-      "img": "assets/products/pth-s41.jpg",
+      "img": "assets/products/pth-1306.jpg",
       "images": [
-        "assets/products/pth-s41.jpg"
+        "assets/products/pth-1306.jpg"
       ],
       "featured": false
     },
     {
-      "id": "pth-s42",
-      "sku": "PTH-S42",
+      "id": "pth-1307",
+      "sku": "PTH-1307",
       "cat": "rehab",
       "name_en": "Male Dog Diaper",
       "name_zh": "公犬尿裤",
@@ -1633,7 +1633,7 @@
       "specs": [
         {
           "k": "Model",
-          "v": "PTH-S42"
+          "v": "PTH-1307"
         },
         {
           "k": "Color",
@@ -1665,9 +1665,9 @@
         }
       ],
       "moq": "",
-      "img": "assets/products/pth-s42.jpg",
+      "img": "assets/products/pth-1307.jpg",
       "images": [
-        "assets/products/pth-s42.jpg"
+        "assets/products/pth-1307.jpg"
       ],
       "featured": false
     },

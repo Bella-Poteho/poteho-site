@@ -1,3 +1,13 @@
+# Retired S41/S42 SKU aliases -> PTH-1306/1307
+/products/pth-s41.html  /products/pth-1306.html  301
+/products/pth-s41  /products/pth-1306.html  301
+/products/pth-s41.zh.html  /products/pth-1306.zh.html  301
+/assets/products/pth-s41.jpg  /assets/products/pth-1306.jpg  301
+/products/pth-s42.html  /products/pth-1307.html  301
+/products/pth-s42  /products/pth-1307.html  301
+/products/pth-s42.zh.html  /products/pth-1307.zh.html  301
+/assets/products/pth-s42.jpg  /assets/products/pth-1307.jpg  301
+
 # Retired early delivery-guide page -> current shipping page
 /delivery-guide.html  /shipping.html  301
 /delivery-guide  /shipping.html  301
