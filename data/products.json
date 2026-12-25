@@ -1670,6 +1670,499 @@
         "assets/products/pth-s42.jpg"
       ],
       "featured": false
+    },
+    {
+      "id": "pth-1403",
+      "sku": "PTH-1403",
+      "cat": "rehab",
+      "name_en": "4-Step Dog Stairs for Bed",
+      "name_zh": "四阶宠物床边楼梯",
+      "short_en": "Four-step pet stairs for beds and sofas, with a non-slip surface.",
+      "short_zh": "四阶床边沙发楼梯，防滑踏面，方便宠物上下。",
+      "description_en": "Four-step dog stairs that help small or senior pets reach beds and sofas without jumping. Made of PP and polyester with a non-slip, removable cover; 35 × 60 × 40 cm.",
+      "description_zh": "四阶宠物楼梯，帮助小型犬或年长宠物安全上下床与沙发，无需跳跃。PP+聚酯纤维材质，防滑可拆洗踏面，尺寸 35 × 60 × 40 cm。",
+      "specs": [
+        {
+          "k": "Model",
+          "v": "PTH-1403"
+        },
+        {
+          "k": "Color",
+          "v": "Gray"
+        },
+        {
+          "k": "Material",
+          "v": "PP + Polyester"
+        },
+        {
+          "k": "Steps",
+          "v": "4"
+        },
+        {
+          "k": "Size",
+          "v": "35 × 60 × 40 cm"
+        }
+      ],
+      "moq": "",
+      "img": "assets/products/pth-1403.jpg",
+      "images": [
+        "assets/products/pth-1403.jpg"
+      ],
+      "featured": false
+    },
+    {
+      "id": "pth-1404",
+      "sku": "PTH-1404",
+      "cat": "rehab",
+      "name_en": "Anti-slip Dog Ramp for Small Dogs and Cats",
+      "name_zh": "小型犬猫防滑坡道",
+      "short_en": "Soft foam pet ramp in 3-step and 4-step sizes, gentle on joints.",
+      "short_zh": "柔软海绵宠物坡道，3 阶与 4 阶可选，减轻关节负担。",
+      "description_en": "A cushioned anti-slip ramp for small dogs and cats, available in a 3-step (58 × 41 × 35 cm) and a 4-step (72 × 41 × 45 cm) version. Polyester cover with sponge filling.",
+      "description_zh": "柔软防滑宠物坡道，适合小型犬与猫。3 阶款 58 × 41 × 35 cm，4 阶款 72 × 41 × 45 cm；聚酯纤维面料与海绵填充，缓冲关节压力。",
+      "specs": [
+        {
+          "k": "Model",
+          "v": "PTH-1404"
+        },
+        {
+          "k": "Color",
+          "v": "Yellow / Gray"
+        },
+        {
+          "k": "Material",
+          "v": "Polyester + Sponge"
+        },
+        {
+          "k": "3-Step Size",
+          "v": "58 × 41 × 35 cm (Yellow)"
+        },
+        {
+          "k": "4-Step Size",
+          "v": "72 × 41 × 45 cm (Gray)"
+        }
+      ],
+      "moq": "",
+      "img": "assets/products/pth-1404.jpg",
+      "images": [
+        "assets/products/pth-1404.jpg"
+      ],
+      "featured": false
+    },
+    {
+      "id": "pth-1405",
+      "sku": "PTH-1405",
+      "cat": "rehab",
+      "name_en": "Foldable Dog Stairs for Car",
+      "name_zh": "可折叠车载宠物楼梯",
+      "short_en": "Foldable four-step car stairs with steel frame and non-slip treads.",
+      "short_zh": "四阶可折叠车载楼梯，钢架支撑防滑踏面。",
+      "description_en": "Four-step foldable stairs for getting pets into cars and SUVs. Built with double-layer 600D Oxford cloth, PE board and a 19 mm steel pipe frame; two sizes up to 120 × 47 × 93 cm, folding flat for storage.",
+      "description_zh": "四阶可折叠车载楼梯，方便宠物上下汽车与 SUV。双层 600D 牛津布 + PE 板 + 19mm 钢管框架；两种尺寸最大 120 × 47 × 93 cm，可折叠收纳。",
+      "specs": [
+        {
+          "k": "Model",
+          "v": "PTH-1405"
+        },
+        {
+          "k": "Color",
+          "v": "Black"
+        },
+        {
+          "k": "Material",
+          "v": "Double-layer 600D Oxford cloth + PE board + 19 mm steel pipe"
+        },
+        {
+          "k": "Steps",
+          "v": "4"
+        },
+        {
+          "k": "Size (S)",
+          "v": "101 × 47 × 76 cm; folded 47 × 40 × 12 cm"
+        },
+        {
+          "k": "Size (L)",
+          "v": "120 × 47 × 93 cm; folded 47 × 42 × 12 cm"
+        }
+      ],
+      "moq": "",
+      "img": "assets/products/pth-1405.jpg",
+      "images": [
+        "assets/products/pth-1405.jpg"
+      ],
+      "featured": false
+    },
+    {
+      "id": "pth-1406",
+      "sku": "PTH-1406",
+      "cat": "rehab",
+      "name_en": "Foldable Pet Ramp for Truck",
+      "name_zh": "可折叠卡车宠物坡道",
+      "short_en": "Long folding PP ramp for trucks and tall vehicles, 180 cm long.",
+      "short_zh": "180cm 加长可折叠 PP 坡道，适配卡车与高底盘车辆。",
+      "description_en": "A long, lightweight folding ramp for loading pets into trucks and high vehicles. Made of PP plastic; 180 × 41 cm open, folds to 68 × 41 × 19 cm. Net weight 6.9 kg, gross weight 7.4 kg.",
+      "description_zh": "加长轻便折叠坡道，适合卡车及高底盘车辆上下宠。PP 材质，展开 180 × 41 cm，折叠 68 × 41 × 19 cm；净重 6.9 kg，毛重 7.4 kg。",
+      "specs": [
+        {
+          "k": "Model",
+          "v": "PTH-1406"
+        },
+        {
+          "k": "Color",
+          "v": "Black"
+        },
+        {
+          "k": "Material",
+          "v": "PP"
+        },
+        {
+          "k": "Product Size",
+          "v": "180 × 41 cm"
+        },
+        {
+          "k": "Folded Size",
+          "v": "68 × 41 × 19 cm"
+        },
+        {
+          "k": "N.W. / G.W.",
+          "v": "6.9 kg / 7.4 kg"
+        }
+      ],
+      "moq": "",
+      "img": "assets/products/pth-1406.jpg",
+      "images": [
+        "assets/products/pth-1406.jpg"
+      ],
+      "featured": false
+    },
+    {
+      "id": "pth-1407",
+      "sku": "PTH-1407",
+      "cat": "rehab",
+      "name_en": "Foldable Pet Ramp for Car",
+      "name_zh": "可折叠车载宠物坡道",
+      "short_en": "Compact folding car ramp, 160 × 44 cm, folds to 45 cm.",
+      "short_zh": "紧凑型可折叠车载坡道，展开 160 × 44 cm，折叠后仅 45 cm。",
+      "description_en": "A folding PP ramp for cars that gives pets a gentle incline instead of a jump. Open size 160 × 44 cm; folds down to 45 × 44 × 13 cm for easy storage in the trunk.",
+      "description_zh": "汽车用可折叠 PP 坡道，让宠物以平缓坡度上下车，避免跳跃冲击。展开尺寸 160 × 44 cm，折叠后 45 × 44 × 13 cm，可放入后备箱收纳。",
+      "specs": [
+        {
+          "k": "Model",
+          "v": "PTH-1407"
+        },
+        {
+          "k": "Color",
+          "v": "Black"
+        },
+        {
+          "k": "Material",
+          "v": "PP"
+        },
+        {
+          "k": "Product Size",
+          "v": "160 × 44 cm"
+        },
+        {
+          "k": "Folded Size",
+          "v": "45 × 44 × 13 cm"
+        }
+      ],
+      "moq": "",
+      "img": "assets/products/pth-1407.jpg",
+      "images": [
+        "assets/products/pth-1407.jpg"
+      ],
+      "featured": false
+    },
+    {
+      "id": "pth-1409",
+      "sku": "PTH-1409",
+      "cat": "rehab",
+      "name_en": "Foldable Dog Stretcher",
+      "name_zh": "可折叠宠物担架",
+      "short_en": "Wheeled nylon-and-steel stretcher for moving injured or post-op pets.",
+      "short_zh": "尼龙+钢管带轮担架，转运受伤或术后宠物。",
+      "description_en": "A foldable pet stretcher with wheels for transporting injured, weak or post-operative dogs. Nylon fabric on a steel pipe frame; unfolded 115 × 55 cm (without wheel), folds to 65 × 65 × 8 cm. Pipe 2.2 cm, wheel 15 cm; N.W. 5 kg / G.W. 6 kg.",
+      "description_zh": "带轮可折叠宠物担架，用于转运受伤、体弱或术后犬只。尼龙布+钢管框架；展开（不含轮）115 × 55 cm，折叠 65 × 65 × 8 cm；管径 2.2 cm，轮径 15 cm；净重 5 kg / 毛重 6 kg。",
+      "specs": [
+        {
+          "k": "Model",
+          "v": "PTH-1409"
+        },
+        {
+          "k": "Color",
+          "v": "Black"
+        },
+        {
+          "k": "Material",
+          "v": "Nylon fabric + steel pipe"
+        },
+        {
+          "k": "Unfolded Size (without wheel)",
+          "v": "115 × 55 cm"
+        },
+        {
+          "k": "Folded Size",
+          "v": "65 × 65 × 8 cm"
+        },
+        {
+          "k": "Pipe Diameter",
+          "v": "2.2 cm"
+        },
+        {
+          "k": "Wheel Diameter",
+          "v": "15 cm"
+        },
+        {
+          "k": "N.W. / G.W.",
+          "v": "5 kg / 6 kg"
+        }
+      ],
+      "moq": "",
+      "img": "assets/products/pth-1409.jpg",
+      "images": [
+        "assets/products/pth-1409.jpg"
+      ],
+      "featured": false
+    },
+    {
+      "id": "pth-1410",
+      "sku": "PTH-1410",
+      "cat": "rehab",
+      "name_en": "Portable Foldable Emergency Pet Stretcher",
+      "name_zh": "便携折叠应急宠物担架",
+      "short_en": "Lightweight 0.75 kg Oxford-cloth emergency stretcher, 120 × 72 cm.",
+      "short_zh": "轻便牛津布应急担架，重 0.75 kg，尺寸 120 × 72 cm。",
+      "description_en": "A lightweight foldable emergency stretcher for moving pets during first aid or evacuation. Oxford cloth, 120 × 72 cm, packs down to 29 × 22 × 7 cm and weighs only 0.75 kg.",
+      "description_zh": "轻便折叠应急担架，适用于急救或疏散时转运宠物。牛津布材质，尺寸 120 × 72 cm，收纳后 29 × 22 × 7 cm，仅重 0.75 kg。",
+      "specs": [
+        {
+          "k": "Model",
+          "v": "PTH-1410"
+        },
+        {
+          "k": "Color",
+          "v": "Black / Blue"
+        },
+        {
+          "k": "Material",
+          "v": "Oxford cloth"
+        },
+        {
+          "k": "Size",
+          "v": "120 × 72 cm"
+        },
+        {
+          "k": "Package Size",
+          "v": "29 × 22 × 7 cm"
+        },
+        {
+          "k": "Weight",
+          "v": "0.75 kg"
+        }
+      ],
+      "moq": "",
+      "img": "assets/products/pth-1410.jpg",
+      "images": [
+        "assets/products/pth-1410.jpg"
+      ],
+      "featured": false
+    },
+    {
+      "id": "pth-1411",
+      "sku": "PTH-1411",
+      "cat": "rehab",
+      "name_en": "Bitter Self-adhesive Bandage",
+      "name_zh": "防舔苦味自粘绷带",
+      "short_en": "Bitter-tasting cohesive wrap that discourages licking and biting.",
+      "short_zh": "苦味自粘绷带，帮助减少宠物舔咬伤口与护具。",
+      "description_en": "A bitter-tasting self-adhesive bandage that sticks only to itself, with no clip or tape needed. Helps protect wounds and post-operative sites from licking. Non-woven fabric, 5 cm × 4.5 m, in five colors.",
+      "description_zh": "苦味自粘绷带，只粘自身不粘毛发，无需胶布或夹子固定，帮助防止宠物舔咬伤口及术后部位。无纺布材质，5 cm × 4.5 m，五色可选。",
+      "specs": [
+        {
+          "k": "Model",
+          "v": "PTH-1411"
+        },
+        {
+          "k": "Color",
+          "v": "Purple / Yellow / Green / Blue / White"
+        },
+        {
+          "k": "Material",
+          "v": "Non-woven fabric"
+        },
+        {
+          "k": "Size",
+          "v": "5 cm × 4.5 m"
+        }
+      ],
+      "moq": "",
+      "img": "assets/products/pth-1411.jpg",
+      "images": [
+        "assets/products/pth-1411.jpg"
+      ],
+      "featured": false
+    },
+    {
+      "id": "pth-1614",
+      "sku": "PTH-1614",
+      "cat": "rehab",
+      "name_en": "Pet Drag Bag",
+      "name_zh": "宠物辅助拖行袋",
+      "short_en": "Dacron mobility drag bag in six sizes from XS to XXL.",
+      "short_zh": "涤纶行动辅助拖行袋，XS–XXL 六种尺码。",
+      "description_en": "A dacron support and drag bag that helps move pets with limited hind-leg mobility. Six sizes from XS to XXL with neck 14–52 cm, waist 22–106 cm and length 39–110 cm.",
+      "description_zh": "涤纶行动辅助拖行袋，帮助后肢行动不便的宠物移动。XS–XXL 六种尺码，颈围约 14–52 cm、腰围约 22–106 cm、袋长 39–110 cm。",
+      "specs": [
+        {
+          "k": "Model",
+          "v": "PTH-1614"
+        },
+        {
+          "k": "Color",
+          "v": "Black"
+        },
+        {
+          "k": "Material",
+          "v": "Dacron"
+        },
+        {
+          "k": "Size",
+          "v": "XS / S / M / L / XL / XXL"
+        },
+        {
+          "k": "XS",
+          "v": "Neck 5.5–8.7 in (14–22 cm); Waist 8.7–13.4 in (22–34 cm); Length 15.4 in (39 cm)"
+        },
+        {
+          "k": "S",
+          "v": "Neck 7.8–10.6 in (20–27 cm); Waist 11.8–15.7 in (30–40 cm); Length 17.3 in (44 cm)"
+        },
+        {
+          "k": "M",
+          "v": "Neck 8.7–12.6 in (22–32 cm); Waist 14.1–17.3 in (36–44 cm); Length 22 in (56 cm)"
+        },
+        {
+          "k": "L",
+          "v": "Neck 11.4–15.7 in (29–40 cm); Waist 17.3–27.6 in (44–70 cm); Length 29.1 in (74 cm)"
+        },
+        {
+          "k": "XL",
+          "v": "Neck 13.4–17.7 in (34–45 cm); Waist 22.8–34.6 in (58–88 cm); Length 34.3 in (87 cm)"
+        },
+        {
+          "k": "XXL",
+          "v": "Neck 18.1–20.5 in (46–52 cm); Waist 28.3–41.7 in (72–106 cm); Length 43.3 in (110 cm)"
+        }
+      ],
+      "moq": "",
+      "img": "assets/products/pth-1614.jpg",
+      "images": [
+        "assets/products/pth-1614.jpg"
+      ],
+      "featured": false
+    },
+    {
+      "id": "pth-1615",
+      "sku": "PTH-1615",
+      "cat": "rehab",
+      "name_en": "Dog Lift Harness",
+      "name_zh": "宠物辅助起身背带",
+      "short_en": "Dacron lift harness sized by pet weight from 6 kg to 36 kg.",
+      "short_zh": "涤纶辅助起身背带，按体重覆盖 6–36 kg。",
+      "description_en": "A dacron lift harness with handles to support dogs while standing, climbing stairs or recovering from surgery. Sized by pet weight from 6–9 kg (S) up to 30–36 kg (XXXL).",
+      "description_zh": "带提手的涤纶辅助起身背带，帮助犬只站立、上下楼梯及术后康复移动。按体重分码：S 适用 6–9 kg，最大 XXXL 适用 30–36 kg。",
+      "specs": [
+        {
+          "k": "Model",
+          "v": "PTH-1615"
+        },
+        {
+          "k": "Color",
+          "v": "Blue (S) / Khaki (L and above)"
+        },
+        {
+          "k": "Material",
+          "v": "Dacron"
+        },
+        {
+          "k": "Size",
+          "v": "S / L / XL / XXL / XXXL"
+        },
+        {
+          "k": "S",
+          "v": "Pet 6–9 kg; package 37 × 30 × 14 cm"
+        },
+        {
+          "k": "L",
+          "v": "Pet 9–12 kg; package 36 × 35 × 13 cm"
+        },
+        {
+          "k": "XL",
+          "v": "Pet 12–22 kg; package 36 × 35 × 16.5 cm"
+        },
+        {
+          "k": "XXL",
+          "v": "Pet 22–30 kg; package 36 × 35 × 16.5 cm"
+        },
+        {
+          "k": "XXXL",
+          "v": "Pet 30–36 kg; package 43 × 36 × 14.5 cm"
+        }
+      ],
+      "moq": "",
+      "img": "assets/products/pth-1615.jpg",
+      "images": [
+        "assets/products/pth-1615.jpg"
+      ],
+      "featured": false
+    },
+    {
+      "id": "pth-1616",
+      "sku": "PTH-1616",
+      "cat": "rehab",
+      "name_en": "Dog Back Brace",
+      "name_zh": "狗狗背部护具",
+      "short_en": "Neoprene back support brace in three weight-based sizes.",
+      "short_zh": "氯丁橡胶背部支撑护具，按体重分三种尺码。",
+      "description_en": "A neoprene back brace that provides gentle support for dogs with back strain or during recovery. Three sizes fit dogs up to 6 kg, 6–10 kg and 10–15 kg.",
+      "description_zh": "氯丁橡胶背部护具，为背部劳损或恢复期犬只提供温和支撑。三种尺码分别适用 ≤6 kg、6–10 kg 与 10–15 kg 犬只。",
+      "specs": [
+        {
+          "k": "Model",
+          "v": "PTH-1616"
+        },
+        {
+          "k": "Color",
+          "v": "Black"
+        },
+        {
+          "k": "Material",
+          "v": "Neoprene fabric"
+        },
+        {
+          "k": "Size",
+          "v": "S / M / L"
+        },
+        {
+          "k": "S",
+          "v": "≤ 6 kg dog"
+        },
+        {
+          "k": "M",
+          "v": "6–10 kg dog"
+        },
+        {
+          "k": "L",
+          "v": "10–15 kg dog"
+        }
+      ],
+      "moq": "",
+      "img": "assets/products/pth-1616.jpg",
+      "images": [
+        "assets/products/pth-1616.jpg"
+      ],
+      "featured": false
     }
   ]
 }
