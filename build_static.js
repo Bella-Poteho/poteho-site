@@ -601,7 +601,7 @@ ${mainInner}
     </div>
   </main>
 ${footer(lang)}
-  <script src="/js/i18n.js?v=20261225"></script>
+  <script src="/js/i18n.js?v=20261225b"></script>
   <script src="/js/static-chrome.js?v=20261225"></script>
   <script src="/js/tawk.js?v=20261225"></script>
 </body>
