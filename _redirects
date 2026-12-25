@@ -1,3 +1,7 @@
+# Retired early delivery-guide page -> current shipping page
+/delivery-guide.html  /shipping.html  301
+/delivery-guide  /shipping.html  301
+
 # Old product URLs were indexed before the catalogue rebuild.
 # Keep their link equity and avoid a wall of 404s.
 /products/apparel-jacket-01.es.html  /products.html  301

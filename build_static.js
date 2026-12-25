@@ -657,7 +657,6 @@ const core = [
   ["/blog.html", 0.8],
   ["/about.html", 0.7],
   ["/contact.html", 0.7],
-  ["/delivery-guide.html", 0.6],
   ["/size-guide.html", 0.6],
   ["/shipping.html", 0.5],
   ["/cookie.html", 0.4],
